@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 10753,
+    "event_count": 10754,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -242921,6 +242921,31 @@
       ],
       "igdb_updated_at": "2026-11-25T06:41:29+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "e9162a3a255b1c4746113f@game-release-calendar",
+      "date": "2026-11-24",
+      "title": "Hellwake",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Hellwake is a dark fantasy incremental action RPG inspired by Diablo I and II. The player raises a party of up to five heroes from seven callings and sends them down through seven acts of Hell, each ending in a master's lair. Combat runs automatically; the player shapes the builds through three skill trees per calling, sigils and gear: 184 uniques, 34 sets, 91 runewords, rares, charms and gems, with crafting at the…",
+      "cover_image_id": "codp6l",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codp6l.jpg",
+      "source": "https://www.igdb.com/games/hellwake",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-28",
+      "sequence": 0,
+      "igdb_game_id": 431877,
+      "igdb_release_date_ids": [
+        998135
+      ],
+      "igdb_updated_at": "2026-11-28T22:35:27+00:00",
+      "igdb_release_status": "Early Access"
     },
     {
       "uid": "623862b38527d0a182bd44@game-release-calendar",
