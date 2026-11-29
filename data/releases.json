@@ -10,14 +10,14 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 10754,
+    "event_count": 10831,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
       "enabled": true,
-      "last_scan": "2026-11-28",
-      "window_start": "2026-10-14",
-      "window_end": "2028-11-27",
+      "last_scan": "2026-11-29",
+      "window_start": "2026-10-15",
+      "window_end": "2028-11-28",
       "platforms": [
         "PC",
         "PS5",
@@ -142446,31 +142446,6 @@
       "igdb_release_status": "Early Access"
     },
     {
-      "uid": "4b467f7c2bb9f8f7500134@game-release-calendar",
-      "date": "2026-09-30",
-      "title": "Beatcore Zero",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "source": "https://www.igdb.com/games/beatcore-zero",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-08-12",
-      "sequence": 0,
-      "igdb_game_id": 405143,
-      "igdb_release_date_ids": [
-        959884
-      ],
-      "igdb_updated_at": "2026-09-01T14:27:51+00:00",
-      "igdb_release_status": "Full Release",
-      "summary": "Try Beatcore for free! A simple rhythm game where you hit beats as they come down the lanes. This version does not permit access to the workshop.",
-      "cover_image_id": "cocclb",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocclb.jpg"
-    },
-    {
       "uid": "a61dbf26a44f1aa3937177@game-release-calendar",
       "date": "2026-09-30",
       "title": "Behind the Beyond",
@@ -143152,31 +143127,6 @@
       ],
       "igdb_updated_at": "2026-10-16T05:32:12+00:00",
       "igdb_release_status": "Full Release"
-    },
-    {
-      "uid": "fc6245fc8fe193b87c2185@game-release-calendar",
-      "date": "2026-09-30",
-      "title": "Farming With Lasers",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "source": "https://www.igdb.com/games/farming-with-lasers",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-08-12",
-      "sequence": 0,
-      "igdb_game_id": 389365,
-      "igdb_release_date_ids": [
-        921508
-      ],
-      "igdb_updated_at": "2026-06-03T23:18:23+00:00",
-      "igdb_release_status": "Full Release",
-      "summary": "Incinerate various pests with your giant laser, as you grow your farm. Purchase incremental upgrades to expedite the process.",
-      "cover_image_id": "cobi37",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobi37.jpg"
     },
     {
       "uid": "b2dce4e9c800e9dc341f4c@game-release-calendar",
@@ -146690,31 +146640,6 @@
         984726
       ],
       "igdb_updated_at": "2026-11-03T07:13:17+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
-      "uid": "25db5c3af3385f39957dda@game-release-calendar",
-      "date": "2026-10-01",
-      "title": "Tile & Error",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "A word-game roguelite. Place words to crack escalating score targets, enchant single tiles until they detonate, freeze or pay gold, and tilt the whole board when nothing fits. Bosses rewrite the rules, the shop rebuilds your bag, and every run digs deeper into the alphabet.",
-      "cover_image_id": "cocpdy",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocpdy.jpg",
-      "source": "https://www.igdb.com/games/tile-and-error--1",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-08-17",
-      "sequence": 0,
-      "igdb_game_id": 413899,
-      "igdb_release_date_ids": [
-        954242
-      ],
-      "igdb_updated_at": "2026-08-17T02:34:32+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -163634,6 +163559,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "ccdd8b4e99ceeec6de5119@game-release-calendar",
+      "date": "2026-10-15",
+      "title": "Thinki: Brain Games",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A small collection of brain games built around logic, thinking, and problem-solving. Pick a game, learn the rules in seconds, and enjoy quick challenges made for short, casual sessions.",
+      "cover_image_id": "codpdd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpdd.jpg",
+      "source": "https://www.igdb.com/games/thinki-brain-games",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431918,
+      "igdb_release_date_ids": [
+        998222
+      ],
+      "igdb_updated_at": "2026-11-29T07:03:54+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "975dec4b25069c7844712a@game-release-calendar",
       "date": "2026-10-15",
       "title": "Tormented Souls II — Switch 2 release",
@@ -164684,8 +164634,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "A social casino where the only thing at stake is bragging rights. Play 20+ games, from slots, Plinko and Crash to live poker and case battles with friends, using free play-money chips. Climb weekly leaderboards, finish quests and unlock cosmetics. No real-money gambling or payouts.",
-      "cover_image_id": "cod1pg",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod1pg.jpg",
+      "cover_image_id": "codmky",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codmky.jpg",
       "source": "https://www.igdb.com/games/house-zero",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -170013,8 +169963,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "The work Poems of Touch: Half Sleep Winter explores the act of scanning and wandering through narrative spaces of image, sound, and text by “touching” the image surface with a computer mouse. Through these acoustically represented touches, the viewer sinks through layers of collage-like images. On the audio level, field recordings and electronic sound collages contrast with the images. In addition, each image can…",
-      "cover_image_id": "cod9vl",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod9vl.jpg",
+      "cover_image_id": "codmt3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codmt3.jpg",
       "source": "https://www.igdb.com/games/poems-of-touch-half-sleep-winter",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -170723,8 +170673,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "This DLC adds mages and clerics to the kingdom’s army, along with a Mage School for training them. A new trait system introduces more than 40 modifiers that can shape each game with bonuses, drawbacks, or restrictions.",
-      "cover_image_id": "cod8fl",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod8fl.jpg",
+      "cover_image_id": "codlnz",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codlnz.jpg",
       "source": "https://www.igdb.com/games/becastled-traits-and-some-magic",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -170749,8 +170699,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Scavenge a dying city before sunrise in a first-person world rendered in 3D ASCII. Follow hidden routes, build a home beneath the streets, and descend toward Liminal Corp. Explore a possible future in Wasteland, where repairs made in the past can change what survives.",
-      "cover_image_id": "codbm8",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codbm8.jpg",
+      "cover_image_id": "codmu6",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codmu6.jpg",
       "source": "https://www.igdb.com/games/beyond-dawn--1",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -173397,6 +173347,31 @@
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocmbc.jpg"
     },
     {
+      "uid": "6d10c6da3cc6ccbf46772f@game-release-calendar",
+      "date": "2026-10-23",
+      "title": "SpookyJong",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": null,
+      "cover_image_id": "codpg3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpg3.jpg",
+      "source": "https://www.igdb.com/games/spookyjong",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431956,
+      "igdb_release_date_ids": [
+        998445
+      ],
+      "igdb_updated_at": "2026-11-29T17:21:49+00:00",
+      "igdb_release_status": null
+    },
+    {
       "uid": "4637e44e663f42fc3b905c@game-release-calendar",
       "date": "2026-10-23",
       "title": "Strikem",
@@ -173636,8 +173611,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "VBuddy is back, written from the ground up to be more featureful and better than ever! Feed sweets and tiny people to a cast of colourful characters and unlock new toys, skins and backgrounds for your V-Buddy UltraDeluxe!",
-      "cover_image_id": null,
-      "cover_url": null,
+      "cover_image_id": "codpen",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpen.jpg",
       "source": "https://www.igdb.com/games/v-buddy-ultradeluxe",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -173863,31 +173838,6 @@
       ],
       "igdb_updated_at": "2026-10-29T02:47:40+00:00",
       "igdb_release_status": "Full Release"
-    },
-    {
-      "uid": "7ea8d0022c5dd2606fd0ab@game-release-calendar",
-      "date": "2026-10-24",
-      "title": "Donkey Jump: In the Loop",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "source": "https://www.igdb.com/games/donkey-jump-in-the-loop",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-02",
-      "sequence": 1,
-      "igdb_game_id": 364883,
-      "igdb_release_date_ids": [
-        972213
-      ],
-      "igdb_updated_at": "2026-10-01T22:45:22+00:00",
-      "igdb_release_status": "Full Release",
-      "summary": "Jump, build, and survive! Guide a goofy donkey through endless loops with card-based paths and unpredictable challenges.",
-      "cover_image_id": "coadwc",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coadwc.jpg"
     },
     {
       "uid": "3b36f763251deef4a38506@game-release-calendar",
@@ -177953,8 +177903,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Discover the world through a magical travel book. YunYou uses Gaussian Splatting to bring real landscapes into immersive VR. Flip pages to explore stunning scenery, walk freely, and listen to cultural stories. Peaceful, beautiful, and deeply engaging.",
-      "cover_image_id": "cod6pf",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod6pf.jpg",
+      "cover_image_id": "codm1o",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codm1o.jpg",
       "source": "https://www.igdb.com/games/cloud-journeyvr",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -182363,31 +182313,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "58322eb398899633ee0429@game-release-calendar",
-      "date": "2026-10-28",
-      "title": "Annie's Dineinn",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "DineInn is a cooking game where you manage a kitchen and motel while maintaining a relationship with your daughter and the local communities. Your choices and decisions show impact in the real world. Work hard through the tough times and restore the building for a grand opening. The gameplay can be described as a combination of elements from farming, poultry, cooking, cleaning, inventory management, restoration,etc…",
-      "cover_image_id": "cocv4w",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocv4w.jpg",
-      "source": "https://www.igdb.com/games/annies-dineinn",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-01",
-      "sequence": 0,
-      "igdb_game_id": 416982,
-      "igdb_release_date_ids": [
-        972026
-      ],
-      "igdb_updated_at": "2026-10-01T20:11:00+00:00",
-      "igdb_release_status": "Early Access"
-    },
-    {
       "uid": "4d6eaf615e5f492186a782@game-release-calendar",
       "date": "2026-10-28",
       "title": "Anomalith",
@@ -184353,31 +184278,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "e77ab078336bef998591e7@game-release-calendar",
-      "date": "2026-10-28",
-      "title": "No Return Address",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Night shift at a distribution center. Ordinary packages go forward, strange ones go to reject. Just dont make a mistake when the boxes start containing things that should never be there.",
-      "cover_image_id": "cocm7l",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocm7l.jpg",
-      "source": "https://www.igdb.com/games/no-return-address",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-01",
-      "sequence": 0,
-      "igdb_game_id": 412207,
-      "igdb_release_date_ids": [
-        972020
-      ],
-      "igdb_updated_at": "2026-10-01T20:03:55+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
       "uid": "7d6f12b5ab3e870b3e00c4@game-release-calendar",
       "date": "2026-10-28",
       "title": "Nonogram Art",
@@ -185997,7 +185897,7 @@
     {
       "uid": "7df3c99d79e8c04779a7b6@game-release-calendar",
       "date": "2026-10-29",
-      "title": "An Eggcelent Sorting Game",
+      "title": "An Eggcellent Sorting Game",
       "platforms": [
         "PS5"
       ],
@@ -186007,11 +185907,11 @@
       "summary": "Sort thousands of colorful eggs by matching their patterns in this relaxing organizing game. Turn a giant mess into satisfying order, level up 8 skills, meet quirky characters, and complete quests. No rush, no pressure. Just you and an eggnormous pile of eggs!",
       "cover_image_id": "code86",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/code86.jpg",
-      "source": "https://www.igdb.com/games/an-eggcelent-sorting-game",
+      "source": "https://www.igdb.com/games/an-eggcellent-sorting-game",
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-11-17",
-      "sequence": 8,
+      "sequence": 9,
       "igdb_game_id": 428301,
       "igdb_release_date_ids": [
         993122
@@ -186801,31 +186701,6 @@
       ],
       "igdb_updated_at": "2026-10-06T22:26:26+00:00",
       "igdb_release_status": "Full Release"
-    },
-    {
-      "uid": "827d98b8c0145e628f665c@game-release-calendar",
-      "date": "2026-10-29",
-      "title": "Computer Manufacturer",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "source": "https://www.igdb.com/games/computer-manufacturer",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-01",
-      "sequence": 1,
-      "igdb_game_id": 348901,
-      "igdb_release_date_ids": [
-        971900
-      ],
-      "igdb_updated_at": "2026-10-01T16:49:47+00:00",
-      "igdb_release_status": "Early Access",
-      "summary": "Develop your computer empire, control costs, and increase profits. Decide whether to develop hardware in-house or purchase it, and whether to prioritize cost-effectiveness or pursue higher profits. The choices are all up to you.",
-      "cover_image_id": "co9ynz",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co9ynz.jpg"
     },
     {
       "uid": "6ad4ea373b82c7b051f28e@game-release-calendar",
@@ -189554,8 +189429,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Broke, principled, and full of terrible ideas. Build sentences from word blocks and watch them come to life. No strength needed here, no sword, no good intentions: just look closely, move the one piece that matters, and watch everything else fall apart.",
-      "cover_image_id": "cod7rz",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod7rz.jpg",
+      "cover_image_id": "codn8l",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codn8l.jpg",
       "source": "https://www.igdb.com/games/rookie-rook",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -193114,31 +192989,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "8d8eff4bd32528acc3d641@game-release-calendar",
-      "date": "2026-10-30",
-      "title": "Kill or Be Killed",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Kill or Be Killed is a fast-paced action combat game where deadly combos and quick thinking decide who survives. Outsmart your opponents, punish their mistakes, and master your next move in multiplayer PvP or sharpen your skills solo against bots.",
-      "cover_image_id": "cod793",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod793.jpg",
-      "source": "https://www.igdb.com/games/kill-or-be-killed--1",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-23",
-      "sequence": 0,
-      "igdb_game_id": 424934,
-      "igdb_release_date_ids": [
-        981475
-      ],
-      "igdb_updated_at": "2026-10-22T21:09:18+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
       "uid": "89176e57168852e24fc7ff@game-release-calendar",
       "date": "2026-10-30",
       "title": "Kinetiks",
@@ -193403,8 +193253,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Malebolge is a first-person survival horror game set in Dante's Inferno. The player is Dante, alive among the dead, descending from the dark wood to the frozen lake at the bottom of Hell across six chapters, where every location comes from the poem. The creatures that hunt him cannot see where he is: they follow the scent a living body leaves behind, which grows when he runs, when he carries lamp oil and with every…",
-      "cover_image_id": "cod9b2",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod9b2.jpg",
+      "cover_image_id": "codpbu",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpbu.jpg",
       "source": "https://www.igdb.com/games/malebolge",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -193842,31 +193692,6 @@
         975720
       ],
       "igdb_updated_at": "2026-10-09T13:09:46+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
-      "uid": "30e671572f109eb06aeb6c@game-release-calendar",
-      "date": "2026-10-30",
-      "title": "Plobania 47/B",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Immortality is not a blessing, it is a burden. As Milton Clarke, you work at the 47/B Mandatory Sleep Hospital, review documents, surf the internet, and decide who will no longer exist. You don’t kill anyone. You only “put them to sleep.” The rules are clear. Every decision has consequences.",
-      "cover_image_id": "coc0cy",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc0cy.jpg",
-      "source": "https://www.igdb.com/games/plobania-47-slash-b",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-03",
-      "sequence": 1,
-      "igdb_game_id": 400286,
-      "igdb_release_date_ids": [
-        972601
-      ],
-      "igdb_updated_at": "2026-10-02T21:57:52+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -196505,6 +196330,31 @@
         989006
       ],
       "igdb_updated_at": "2026-11-09T11:40:27+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "3f36685dd0d3275274018d@game-release-calendar",
+      "date": "2026-10-31",
+      "title": "Operation Bust Expansion: Summer Vacation",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Earn money through part-time jobs and breast milk sales to buy supplements and new bras, and race full-speed ahead on the path to becoming a bombshell with massive breasts through various breast-enhancement schedules!",
+      "cover_image_id": "codphc",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codphc.jpg",
+      "source": "https://www.igdb.com/games/operation-bust-expansion-summer-vacation",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431979,
+      "igdb_release_date_ids": [
+        998377
+      ],
+      "igdb_updated_at": "2026-11-29T14:38:27+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -199695,6 +199545,31 @@
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocjk2.jpg"
     },
     {
+      "uid": "6ee66aaa19d19c868408f6@game-release-calendar",
+      "date": "2026-11-02",
+      "title": "The Miner Was Replaced",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "DLC / add-on",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Get the mining upgrade for your drone! Program it to dig, explore, and mine underground resources. Using a simple Python-like language, automate excavation, optimize mining routes, and uncover valuable minerals hidden deep beneath the surface. Unlock 8 new underground resources, including coal, quartz, mushrooms and dynamite! Solve various new problems via code, such as digging up ancient ruins without damaging…",
+      "cover_image_id": "codr53",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codr53.jpg",
+      "source": "https://www.igdb.com/games/the-miner-was-replaced",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432025,
+      "igdb_release_date_ids": [
+        998467
+      ],
+      "igdb_updated_at": "2026-11-29T19:34:18+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "92b892d961b7909bf9c132@game-release-calendar",
       "date": "2026-11-02",
       "title": "The Omega Strain",
@@ -202468,6 +202343,31 @@
         976652
       ],
       "igdb_updated_at": "2026-10-13T05:26:50+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "fa1ba4afc308ead935d055@game-release-calendar",
+      "date": "2026-11-04",
+      "title": "A Personal Winter",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A short visual novel about a boy and his senpai spending a night together in a snow-covered city.",
+      "cover_image_id": "codpbb",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpbb.jpg",
+      "source": "https://www.igdb.com/games/a-personal-winter",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431884,
+      "igdb_release_date_ids": [
+        998146
+      ],
+      "igdb_updated_at": "2026-11-28T23:03:13+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -205514,31 +205414,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "750f5d3a782aa2c8480fc7@game-release-calendar",
-      "date": "2026-11-05",
-      "title": "Bros of Bench",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "source": "https://www.igdb.com/games/bros-of-bench",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-08-12",
-      "sequence": 0,
-      "igdb_game_id": 404150,
-      "igdb_release_date_ids": [
-        949236
-      ],
-      "igdb_updated_at": "2026-08-02T21:35:27+00:00",
-      "igdb_release_status": "Full Release",
-      "summary": "Bros of Bench is a chaotic co-op platformer where two players form a dumbbell connected by an adjustable bar. Alternate between lifting each other and flying with jetpacks while mastering coordination, physics, and timing.",
-      "cover_image_id": "coc606",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc606.jpg"
-    },
-    {
       "uid": "2343f6bf4dce2dfd192b2c@game-release-calendar",
       "date": "2026-11-05",
       "title": "Build a Bot",
@@ -205955,8 +205830,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Cozy Witch Store is a first person organizing simulator. Help Selene the witch to sort potions, chests, grimoires and other magical objects after a little incident. Tidy up the store, earn coins and upgrade your skills.",
-      "cover_image_id": "coddnc",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coddnc.jpg",
+      "cover_image_id": "codr3b",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codr3b.jpg",
       "source": "https://www.igdb.com/games/cozy-witch-store",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -217625,31 +217500,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "b519161a8b7be12c3bb195@game-release-calendar",
-      "date": "2026-11-10",
-      "title": "Dustbloom",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Team up with friends in this 1-4 player co-op survival game. Build a massive mobile base, automate your production, and terraform a dead red desert into a lush green world. Craft weapons to survive nightly skeleton attacks and uncover the dark mystery of the lost 14th team.",
-      "cover_image_id": "cocs13",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocs13.jpg",
-      "source": "https://www.igdb.com/games/dustbloom",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-08-28",
-      "sequence": 0,
-      "igdb_game_id": 415355,
-      "igdb_release_date_ids": [
-        958134
-      ],
-      "igdb_updated_at": "2026-08-27T19:30:03+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
       "uid": "1c6c6387190e565188dab4@game-release-calendar",
       "date": "2026-11-10",
       "title": "Dying Patience",
@@ -221832,6 +221682,31 @@
       ],
       "igdb_updated_at": "2026-11-07T19:27:48+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "3a1139d0d3579d59a5dd18@game-release-calendar",
+      "date": "2026-11-11",
+      "title": "Logic Arrows",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Logic Arrows is a sandbox game where you design your own mechanisms: from logic gates to an entire computer. Use simple elements to build complex systems, solve engineering challenges and master computer logic.",
+      "cover_image_id": null,
+      "cover_url": null,
+      "source": "https://www.igdb.com/games/logic-arrows",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431965,
+      "igdb_release_date_ids": [
+        998357
+      ],
+      "igdb_updated_at": "2026-11-29T11:33:49+00:00",
+      "igdb_release_status": null
     },
     {
       "uid": "bebd2ecf2359a32af77388@game-release-calendar",
@@ -226168,31 +226043,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "2cdd11d35576dd1219c437@game-release-calendar",
-      "date": "2026-11-12",
-      "title": "Silent Authority: Blood & Bourbon",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Strategy meets action RPG in the 1920s New York underworld of crime. Collect protection money, trade, and expand your criminal empire while leading your crew in brutal tactical combat. Rule the city with cunning diplomacy or pure bloodshed.",
-      "cover_image_id": "coct11",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coct11.jpg",
-      "source": "https://www.igdb.com/games/silent-authority-blood-and-bourbon",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-09-02",
-      "sequence": 0,
-      "igdb_game_id": 415876,
-      "igdb_release_date_ids": [
-        960046
-      ],
-      "igdb_updated_at": "2026-09-01T19:13:38+00:00",
-      "igdb_release_status": "Early Access"
-    },
-    {
       "uid": "447ed6888b7949b20dbe6b@game-release-calendar",
       "date": "2026-11-12",
       "title": "Sitter",
@@ -227640,8 +227490,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Dark Workshop Simulator is a first-person dark fantasy shop simulator. The player runs an emporium serving adventurers, alchemists and monsters: ordering from suppliers, stocking shelves, setting prices and fulfilling contracts. Potions, blades and tomes are crafted at alchemy, forge and library stations by tracing sigils, and crafters can be hired to work them. Grime builds up over time and attracts customers…",
-      "cover_image_id": "codb1s",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codb1s.jpg",
+      "cover_image_id": "codry4",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codry4.jpg",
       "source": "https://www.igdb.com/games/dark-workshop-simulator",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -229062,6 +228912,31 @@
         964456
       ],
       "igdb_updated_at": "2026-09-12T17:07:30+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "b4bb5e9fc58374254812be@game-release-calendar",
+      "date": "2026-11-13",
+      "title": "Project: Home!",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "After losing your job, you return to your hometown to rebuild your life and renovate your family house. With little money and handyman experience, you reconnect with two childhood friends, Lola and Mira, who are now successful renovation partners. While the energetic Mira favors high-tech comfort, the sweet Lola champions cozy, timeless design. Project: Home! is a slice-of-life romantic visual novel where your…",
+      "cover_image_id": "codpc9",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpc9.jpg",
+      "source": "https://www.igdb.com/games/project-home--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 429805,
+      "igdb_release_date_ids": [
+        992574
+      ],
+      "igdb_updated_at": "2026-11-29T00:07:34+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -230765,31 +230640,6 @@
       ],
       "igdb_updated_at": "2026-11-18T06:53:04+00:00",
       "igdb_release_status": null
-    },
-    {
-      "uid": "f25831cba042903311785c@game-release-calendar",
-      "date": "2026-11-16",
-      "title": "Alderun — PC release",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Platform release",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Alderun is a free-to-play fantasy strategy RPG that blends real-time strategy with MOBA-style hero combat. Players choose a hero, such as a holy knight, a dark summoner, or a marksman with a wolf companion, then level up, learn skills, and buy gear from merchants while leading an army across a variety of battlegrounds. Solo modes include defending a fortress against waves of enemies and bosses, building towers to…",
-      "cover_image_id": "cod71e",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod71e.jpg",
-      "source": "https://www.igdb.com/games/alderun",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-22",
-      "sequence": 0,
-      "igdb_game_id": 424945,
-      "igdb_release_date_ids": [
-        980883
-      ],
-      "igdb_updated_at": "2026-10-22T07:33:19+00:00",
-      "igdb_release_status": "Full Release"
     },
     {
       "uid": "205f4131e272afd80639ad@game-release-calendar",
@@ -235547,8 +235397,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "A bullet-hell shoot 'em up meets hack-and-slash RPG. Become a valkyrie, weave through neon barrages under a sky of iron, hunt loot, forge gear, and fish, farm, cook between sorties. Can't dodge? Grind through it. Can? Chase top ranks. No stamina, no pay-to-win — buy once, play it all.",
-      "cover_image_id": "cod6gs",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod6gs.jpg",
+      "cover_image_id": "codrkw",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codrkw.jpg",
       "source": "https://www.igdb.com/games/barrage-of-valhalla",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -237644,7 +237494,7 @@
     {
       "uid": "0b875e637b1cae5468eb6c@game-release-calendar",
       "date": "2026-11-19",
-      "title": "Volvy’s Adventure: Reslimed",
+      "title": "Volvy's Adventure: Reslimed",
       "platforms": [
         "PC"
       ],
@@ -237658,7 +237508,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-08-28",
-      "sequence": 0,
+      "sequence": 1,
       "igdb_game_id": 323369,
       "igdb_release_date_ids": [
         958444
@@ -238966,6 +238816,31 @@
         995429
       ],
       "igdb_updated_at": "2026-11-22T22:06:11+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "73a6b7b0c9757a0f30660b@game-release-calendar",
+      "date": "2026-11-20",
+      "title": "Paydirt",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A first-person incremental mining and management game with a satirical take on corporate exploitation. Mine ore in an underground workshop, smash rocks using increasingly powerful tools, and send your haul through a pachinko-style settlement machine to earn money. Invest your payouts in equipment upgrades, unlock new mining levels and ore types, and work toward paying off your company debt so you can finally escape…",
+      "cover_image_id": null,
+      "cover_url": null,
+      "source": "https://www.igdb.com/games/paydirt--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431984,
+      "igdb_release_date_ids": [
+        998384
+      ],
+      "igdb_updated_at": "2026-11-29T14:35:44+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -244025,6 +243900,31 @@
       "igdb_release_status": null
     },
     {
+      "uid": "0019b0d38d69a68c0221aa@game-release-calendar",
+      "date": "2026-11-25",
+      "title": "Ashenreign",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Ashenreign is a free-to-play dark fantasy idle RPG with online multiplayer features, set in a pixel art world. The hero fights automatically stage after stage, also while the game is closed, earning gold, experience and loot. Players can join guilds, chat live, trade on a player-run Black Market, fight in a ranked real-time 1 vs 1 Arena and take part in a weekly Guild War. World Bosses are fought by the whole…",
+      "cover_image_id": "codpih",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpih.jpg",
+      "source": "https://www.igdb.com/games/ashenreign",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432005,
+      "igdb_release_date_ids": [
+        998425
+      ],
+      "igdb_updated_at": "2026-11-29T17:08:27+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
       "uid": "5dec37f35545f6335cd4f7@game-release-calendar",
       "date": "2026-11-25",
       "title": "Athelan Battlegrounds",
@@ -244334,9 +244234,9 @@
       "release_type": "Game",
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Eldwyn's Dungeon Academy is a human made top-down action-adventure game where you explore magical dungeons, fight monsters, overcome traps, solve puzzles, and find hidden treasures. What grade will you get?",
-      "cover_image_id": "cod6so",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod6so.jpg",
+      "summary": "Eldwyn's Dungeon Academy is an SNES-era inspired top-down action-adventure game where you explore magical dungeons, collect tools, fight monsters, overcome traps, solve puzzles, and find hidden treasures. What grade will you get? This game is proudly human-made.",
+      "cover_image_id": "codphw",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codphw.jpg",
       "source": "https://www.igdb.com/games/eldwyns-dungeon-academy",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -244752,6 +244652,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "cbdaf6d0a65b49c524b1ce@game-release-calendar",
+      "date": "2026-11-25",
+      "title": "Moshi, Kono Sekai ni Kami-sama ga Iru to Suru Naraba. — PC release",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A drama & fantasy otome game.",
+      "cover_image_id": "co21wh",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co21wh.jpg",
+      "source": "https://www.igdb.com/games/moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 131914,
+      "igdb_release_date_ids": [
+        998269
+      ],
+      "igdb_updated_at": "2026-11-29T06:03:06+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "5ea931afea010ee0936c26@game-release-calendar",
       "date": "2026-11-25",
       "title": "Murmurs of Fear: A Whisper of Loneliness",
@@ -245125,6 +245050,31 @@
       ],
       "igdb_updated_at": "2026-11-26T13:18:20+00:00",
       "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "58e48653675871ed0d6fbb@game-release-calendar",
+      "date": "2026-11-25",
+      "title": "TCG Shop Life",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Start with a humble little shop and turn it into the ultimate destination for trading card fans! Stock your shelves with all kinds of merchandise, arrange furniture, customize your decorations, and set up dedicated battle areas. Create a one-of-a-kind card shop that keeps customers coming back for more!",
+      "cover_image_id": "codpfv",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpfv.jpg",
+      "source": "https://www.igdb.com/games/tcg-shop-life",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431566,
+      "igdb_release_date_ids": [
+        998335
+      ],
+      "igdb_updated_at": "2026-11-29T09:04:12+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "c86d6d26887d55596807d7@game-release-calendar",
@@ -245653,6 +245603,31 @@
         997123
       ],
       "igdb_updated_at": "2026-11-26T12:04:06+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "935b0431a1c3078973abf1@game-release-calendar",
+      "date": "2026-11-26",
+      "title": "Bunny Minesweeper — PS5 release",
+      "platforms": [
+        "PS5"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Multiplayer in Minesweeper? Yes! Play with your friends or random party in classic Minesweeper or try crazy challenging modes! Fun and hard simultaneously!",
+      "cover_image_id": "co2hwn",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co2hwn.jpg",
+      "source": "https://www.igdb.com/games/bunny-minesweeper",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 106579,
+      "igdb_release_date_ids": [
+        998492
+      ],
+      "igdb_updated_at": "2026-11-29T21:34:45+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -246921,6 +246896,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "0fa7179fb1166e8facb33e@game-release-calendar",
+      "date": "2026-11-26",
+      "title": "Staking Your Life on a Prank!",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "The three Fairies of Light have a plan to prank the residents of Gensokyo by planting bombs everywhere, but the pesky Shrine Maiden keeps catching them in the act! Lucky that they're good with getaways... Except the unfortunate Star Sapphire, who has to keep cleaning up the messes she helped make. At least with her ability to sense movement, she can kinda sorta vaguely sense where the bombs are hidden. All the same…",
+      "cover_image_id": "codpku",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpku.jpg",
+      "source": "https://www.igdb.com/games/staking-your-life-on-a-prank",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432017,
+      "igdb_release_date_ids": [
+        998451
+      ],
+      "igdb_updated_at": "2026-11-29T18:35:29+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
       "uid": "a652df1b0d136f61e3810f@game-release-calendar",
       "date": "2026-11-26",
       "title": "Station to Station — PS5 / Switch 2 release",
@@ -247200,6 +247200,31 @@
       "igdb_release_status": null
     },
     {
+      "uid": "133802d738b15bf280b6ad@game-release-calendar",
+      "date": "2026-11-26",
+      "title": "Via Libera: Italian Train Driver",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Via Libera is a first-person train driving simulation on the Florence–Empoli–Pisa line. You'll prepare the train from the cold, read Italian signals, respond to warnings from the train control, receive orders from the manager via radio, and deal with weather and emergencies on the line, according to a real-world timetable.",
+      "cover_image_id": "codpga",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpga.jpg",
+      "source": "https://www.igdb.com/games/via-libera-italian-train-driver",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431961,
+      "igdb_release_date_ids": [
+        998346
+      ],
+      "igdb_updated_at": "2026-11-29T11:03:22+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
       "uid": "ab4bb53a99e6f60775f89f@game-release-calendar",
       "date": "2026-11-26",
       "title": "Vox Populi II: 2026-2029",
@@ -247210,8 +247235,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Create or choose a character with a fully customizable ideology, campaign in elections across numerous countries, then take control of Parliament and the government to lead your nation as you see fit! Your own objectives will determine your victory conditions!",
-      "cover_image_id": "codggv",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codggv.jpg",
+      "cover_image_id": "codrst",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codrst.jpg",
       "source": "https://www.igdb.com/games/vox-populi-ii-2026-2029",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -248077,6 +248102,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "cef2bc4a28a28db94b0dd7@game-release-calendar",
+      "date": "2026-11-27",
+      "title": "Hood",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Local gangs got you laid off your job. In the urban jungle of possibilities, your survival instincts kick in to keep a roof over your head, find ways to make bread alone or with your buddies.",
+      "cover_image_id": "codr55",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codr55.jpg",
+      "source": "https://www.igdb.com/games/hood--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431944,
+      "igdb_release_date_ids": [
+        998311
+      ],
+      "igdb_updated_at": "2026-11-29T07:06:32+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
       "uid": "3ac8108d512c83c8c2476d@game-release-calendar",
       "date": "2026-11-27",
       "title": "Idle Breaker — PC release",
@@ -248124,31 +248174,6 @@
         994957
       ],
       "igdb_updated_at": "2026-11-21T00:22:26+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
-      "uid": "f7c0a61383c88ca2444441@game-release-calendar",
-      "date": "2026-11-27",
-      "title": "Iskra",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "You take on the role of Alice, who wanders through a dark forest in search of a way out. On her journey she meets many figures each one a reflection of her own personality, an echo of her fears, and a manifestation of her subconscious.",
-      "cover_image_id": "cod42a",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod42a.jpg",
-      "source": "https://www.igdb.com/games/iskra",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-10-16",
-      "sequence": 1,
-      "igdb_game_id": 422872,
-      "igdb_release_date_ids": [
-        977776
-      ],
-      "igdb_updated_at": "2026-10-16T07:58:14+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -248677,6 +248702,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "f85632218a90cd796a7325@game-release-calendar",
+      "date": "2026-11-27",
+      "title": "Sime Returns",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Sime Returns is a quirky, darkly comedic action-adventure about a fisherman, his cats, and the island that decided it no longer likes him. Rescue your cats from furious villagers, and unravel the mysteries lurking beneath the sunny shores of the Adriatic.",
+      "cover_image_id": "codr2d",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codr2d.jpg",
+      "source": "https://www.igdb.com/games/sime-returns",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431976,
+      "igdb_release_date_ids": [
+        998375
+      ],
+      "igdb_updated_at": "2026-11-29T14:36:59+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "9f20e46faff6ef71ba2522@game-release-calendar",
       "date": "2026-11-27",
       "title": "Sincerely, Your Diary",
@@ -248687,8 +248737,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Sincerely, Your Diary is a linear visual novel that unfolds entirely on Matt's computer. The story begins in 2009 in Clarenville, a small town in Newfoundland. The player reads and sends messages in a late-2000s messaging app, browses Matt's folders, opens the photos the characters talk about in chat and learns more about Matt's life through his personal files. As the story moves on to the next day, so do the views…",
-      "cover_image_id": "codjk3",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codjk3.jpg",
+      "cover_image_id": "codpix",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpix.jpg",
       "source": "https://www.igdb.com/games/sincerely-your-diary",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -248699,6 +248749,31 @@
         993370
       ],
       "igdb_updated_at": "2026-11-25T03:42:39+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "f4ef71b6f7b608fb24b172@game-release-calendar",
+      "date": "2026-11-27",
+      "title": "Sinful States of America",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "One long trip across America, and every stop is a new temptation.",
+      "cover_image_id": "codpfj",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpfj.jpg",
+      "source": "https://www.igdb.com/games/sinful-states-of-america",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431950,
+      "igdb_release_date_ids": [
+        998325
+      ],
+      "igdb_updated_at": "2026-11-29T09:05:14+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -249224,6 +249299,31 @@
         996443
       ],
       "igdb_updated_at": "2026-11-25T12:31:58+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "450604879682e022ad48df@game-release-calendar",
+      "date": "2026-11-29",
+      "title": "Unedited Footage: The Abandoned Factory",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "YouTuber Junho enters an abandoned factory at night to film his next video. The footage from that night is never uploaded. Explore the dark, three-story factory, complete the shoot, and uncover its secrets in this first-person psychological horror game.",
+      "cover_image_id": "cod6v3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod6v3.jpg",
+      "source": "https://www.igdb.com/games/unedited-footage-the-abandoned-factory",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 424788,
+      "igdb_release_date_ids": [
+        998455
+      ],
+      "igdb_updated_at": "2026-11-29T17:40:11+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -251390,6 +251490,31 @@
       "igdb_release_status": "Alpha"
     },
     {
+      "uid": "898840c00d58ff1e56d76f@game-release-calendar",
+      "date": "2026-12-01",
+      "title": "Night Lab",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Run the night-shift lab of a busy hospital by hand. Open each sample bag, label the tubes, spin the centrifuge and check every result before you stamp it. Call the doctor on critical values. Buy new machines, paint the walls, or invite a friend to share the shift.",
+      "cover_image_id": "codpiy",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpiy.jpg",
+      "source": "https://www.igdb.com/games/night-lab",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432011,
+      "igdb_release_date_ids": [
+        998437
+      ],
+      "igdb_updated_at": "2026-11-29T18:07:11+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "802e6fa19358dcde97f5a7@game-release-calendar",
       "date": "2026-12-01",
       "title": "Noël Macabre",
@@ -251690,6 +251815,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "8cd136a28911c74d66279b@game-release-calendar",
+      "date": "2026-12-01",
+      "title": "SpellFray",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "SpellFray is an online fantasy action RPG for Windows with real-time combat where you aim your own skills. You start as one of four classes and pick one of its four paths at level 30, then join one of two kingdoms and fight for it in a shared world. Level up to 100 across tiered hunting grounds, clear dungeons with a party, farm crops and raise animals, and trade on the market. Each week the hero at the top of the…",
+      "cover_image_id": "codpjf",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpjf.jpg",
+      "source": "https://www.igdb.com/games/spellfray",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432014,
+      "igdb_release_date_ids": [
+        998449
+      ],
+      "igdb_updated_at": "2026-11-29T18:38:18+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "c7a93b93657b98a944613b@game-release-calendar",
       "date": "2026-12-01",
       "title": "Starwake: Echoes of Time",
@@ -251865,6 +252015,31 @@
       "igdb_release_status": "Early Access"
     },
     {
+      "uid": "dc34d4db136acc93cedf52@game-release-calendar",
+      "date": "2026-12-01",
+      "title": "The Whispering God Bound Girl",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": null,
+      "cover_image_id": "codpi3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpi3.jpg",
+      "source": "https://www.igdb.com/games/the-whispering-god-bound-girl",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431995,
+      "igdb_release_date_ids": [
+        998408
+      ],
+      "igdb_updated_at": "2026-11-29T16:33:31+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "1d30b70640704525241bbb@game-release-calendar",
       "date": "2026-12-01",
       "title": "They Are Rising",
@@ -251940,6 +252115,31 @@
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coclxf.jpg"
     },
     {
+      "uid": "e871a96740e9146400e22b@game-release-calendar",
+      "date": "2026-12-02",
+      "title": "Airskipper",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Run through stages in this fast-paced action precision platformer. Rack up a combo and maintain it throughout the stage to score big at the end, or create your own stages and share them with others!",
+      "cover_image_id": "coc2rp",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc2rp.jpg",
+      "source": "https://www.igdb.com/games/airskipper",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 401463,
+      "igdb_release_date_ids": [
+        998336
+      ],
+      "igdb_updated_at": "2026-11-29T09:04:59+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "a6d2c64df536dd2d11f023@game-release-calendar",
       "date": "2026-12-02",
       "title": "Buy the Dip, Milady",
@@ -251962,6 +252162,31 @@
         995976
       ],
       "igdb_updated_at": "2026-11-24T08:03:25+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "ffab20d1c0b43ceccb02d4@game-release-calendar",
+      "date": "2026-12-02",
+      "title": "Cecilia",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Cecilia is a Zelda-like action-adventure with Game Boy Color–inspired pixel art. As a royal guard, venture through puzzle-filled dungeons, find items that open new paths, and face challenging bosses to bring the kidnapped Prince Erick home.",
+      "cover_image_id": "codpji",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpji.jpg",
+      "source": "https://www.igdb.com/games/cecilia",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432016,
+      "igdb_release_date_ids": [
+        998450
+      ],
+      "igdb_updated_at": "2026-11-29T18:35:43+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -252952,6 +253177,31 @@
       "igdb_release_status": "Early Access"
     },
     {
+      "uid": "a6ccda6d779a7b574e9090@game-release-calendar",
+      "date": "2026-12-03",
+      "title": "Dinghai: The Ocean Pillar",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Dinghai: The Ocean Pillar is an action RPG-roguelike set in the mythic world of the Classic of Mountains and Seas, where ancient gods, demons, and forgotten powers collide.",
+      "cover_image_id": "coc6vr",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc6vr.jpg",
+      "source": "https://www.igdb.com/games/dinghai-the-ocean-pillar",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 404908,
+      "igdb_release_date_ids": [
+        998462
+      ],
+      "igdb_updated_at": "2026-11-29T19:02:48+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "b72364d74961d9ba7ef1@chatgpt-game-release-calendar",
       "date": "2026-12-03",
       "title": "Dragon Quest Monsters: The Withered World",
@@ -253765,9 +254015,10 @@
     {
       "uid": "18c01401fac9afabeb49d1@game-release-calendar",
       "date": "2026-12-03",
-      "title": "Thysiastery — PS5 release",
+      "title": "Thysiastery — PS5 / Switch release",
       "platforms": [
-        "PS5"
+        "PS5",
+        "Switch"
       ],
       "release_type": "Platform release",
       "price": "TBA / not verified",
@@ -253779,12 +254030,13 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-11-25",
-      "sequence": 0,
+      "sequence": 2,
       "igdb_game_id": 334695,
       "igdb_release_date_ids": [
-        994141
+        994141,
+        998359
       ],
-      "igdb_updated_at": "2026-11-25T07:07:24+00:00",
+      "igdb_updated_at": "2026-11-29T12:01:20+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -254473,6 +254725,31 @@
       "summary": "LarsGadiel is a classic NES-style Metroidvania and the prequel to Xenon Valkyrie.",
       "cover_image_id": "cocaq8",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocaq8.jpg"
+    },
+    {
+      "uid": "6ad2e54e5da6ae1fef6aeb@game-release-calendar",
+      "date": "2026-12-04",
+      "title": "Laureate",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "\"A one-of-a-kind visual novel—a useless, yet truly unique work of art.\"",
+      "cover_image_id": "codpi2",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpi2.jpg",
+      "source": "https://www.igdb.com/games/laureate",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431994,
+      "igdb_release_date_ids": [
+        998407
+      ],
+      "igdb_updated_at": "2026-11-29T16:33:36+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "5db6e612a18ce4dcbef6d5@game-release-calendar",
@@ -255404,6 +255681,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "aeb7ab71b77f246145815d@game-release-calendar",
+      "date": "2026-12-07",
+      "title": "Mermaids Are Seafood",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Gamble your blood and Credits in this incremental horror. Bet against suspected Mermaids and upgrade your luck with insider info. If you catch the wrong suspect, you'll cannibalise an innocent human.",
+      "cover_image_id": "codpi0",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpi0.jpg",
+      "source": "https://www.igdb.com/games/mermaids-are-seafood",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 381188,
+      "igdb_release_date_ids": [
+        998406
+      ],
+      "igdb_updated_at": "2026-11-29T15:03:53+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "26a8cab539949532a5d9ae@game-release-calendar",
       "date": "2026-12-07",
       "title": "Mik",
@@ -255654,31 +255956,6 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "e60bfeee2bff54f0ccf7f1@game-release-calendar",
-      "date": "2026-12-07",
-      "title": "The Industrial Council",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "source": "https://www.igdb.com/games/the-industrial-council",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-08-12",
-      "sequence": 0,
-      "igdb_game_id": 390348,
-      "igdb_release_date_ids": [
-        937560
-      ],
-      "igdb_updated_at": "2026-07-02T17:54:53+00:00",
-      "igdb_release_status": "Full Release",
-      "summary": "A cozy AI driven game where you play a journalist in a steampunk fantasy city. Change is coming to Raversul, and with the help of your imp and your newspaper you will play a powerful role in shaping it. Solve mysteries, uncover stories, and shape politics in this revolutionary new game.",
-      "cover_image_id": "cobjr7",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobjr7.jpg"
-    },
-    {
       "uid": "7635ce7f69e97841f57889@game-release-calendar",
       "date": "2026-12-07",
       "title": "The Regreening",
@@ -255802,6 +256079,31 @@
       ],
       "igdb_updated_at": "2026-10-13T08:36:26+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "e80c505820a7374235eae9@game-release-calendar",
+      "date": "2026-12-07",
+      "title": "Zombie Brain",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Zombie Brain is a top-down co-op shooter where you hold the line against ever-growing zombie hordes, alone or with up to 4 friends online. Earn money between waves to buy weapons and supplies and build barricades, walls and turrets to funnel the horde, then test yourself in endless survival waves, a four-level story campaign, a daily challenge with new rules each day, or team PvP, as blizzards, fog, eruptions and…",
+      "cover_image_id": "codry5",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codry5.jpg",
+      "source": "https://www.igdb.com/games/zombie-brain",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432035,
+      "igdb_release_date_ids": [
+        998484
+      ],
+      "igdb_updated_at": "2026-11-29T21:05:25+00:00",
+      "igdb_release_status": null
     },
     {
       "uid": "80d24fa98a0508b1629306@game-release-calendar",
@@ -256491,6 +256793,31 @@
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cob06m.jpg"
     },
     {
+      "uid": "ff2ee953dfc80c9924480f@game-release-calendar",
+      "date": "2026-12-08",
+      "title": "The Last Grave Job",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Online co-op horror for up to 4 players. Sneak into a cemetery at night, find the right graves, dig up the loot and haul it back to your wheelbarrow. Stay quiet, avoid the Keeper and get out alive.",
+      "cover_image_id": "codbf7",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codbf7.jpg",
+      "source": "https://www.igdb.com/games/the-last-grave-job",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 428434,
+      "igdb_release_date_ids": [
+        998232
+      ],
+      "igdb_updated_at": "2026-11-29T02:55:59+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "a921f51cc053fd50906562@game-release-calendar",
       "date": "2026-12-08",
       "title": "Thomas & Friends: Wonders of Sodor - Henry Add-On",
@@ -256517,6 +256844,31 @@
         997344
       ],
       "igdb_updated_at": "2026-11-26T22:37:18+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "a1e99b707251b27553819e@game-release-calendar",
+      "date": "2026-12-08",
+      "title": "Waddle Detour",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Help Waddly, a very likeable penguin, reach his fishing spot in a deceptively cute but seriously challenging puzzle game. Combine blocks, harness their unique abilities, and find your very own solution so Waddly doesn't stay hungry for much longer!",
+      "cover_image_id": "codpq9",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpq9.jpg",
+      "source": "https://www.igdb.com/games/waddle-detour",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432018,
+      "igdb_release_date_ids": [
+        998452
+      ],
+      "igdb_updated_at": "2026-11-29T18:34:29+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -256872,6 +257224,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "54eb50183e499426d59571@game-release-calendar",
+      "date": "2026-12-09",
+      "title": "Trebuchet Hold'em",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Conquer castles with poker in this medieval roguelike deckbuilder. Your deck is your army: soldiers gain experience, get wounded and fall. Play poker hands against walls and garrisons, collect war banners, march through three regions and storm the Royal City.",
+      "cover_image_id": "codpdb",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpdb.jpg",
+      "source": "https://www.igdb.com/games/trebuchet-holdem",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431917,
+      "igdb_release_date_ids": [
+        998221
+      ],
+      "igdb_updated_at": "2026-11-29T03:34:52+00:00",
+      "igdb_release_status": null
+    },
+    {
       "uid": "156b44b352bf4be4994853@game-release-calendar",
       "date": "2026-12-09",
       "title": "Ultracapitalism",
@@ -256894,6 +257271,31 @@
         979217
       ],
       "igdb_updated_at": "2026-10-19T00:57:15+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "66f4a32b60cc9ccc09f1db@game-release-calendar",
+      "date": "2026-12-09",
+      "title": "We Need More Nails",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "1-4 friends with sticky tongues. A wobbly minecart that needs to get to the other side of the canyon. Loose wood and a limited number of nails. That’s all you get! Now only questionable engineering skills (and friendly sabotage) stand between you and ancient treasure.",
+      "cover_image_id": "codga0",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codga0.jpg",
+      "source": "https://www.igdb.com/games/we-need-more-nails",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431376,
+      "igdb_release_date_ids": [
+        998423
+      ],
+      "igdb_updated_at": "2026-11-29T15:38:29+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -257080,7 +257482,7 @@
     {
       "uid": "41a1c4bbacb473b4377f58@game-release-calendar",
       "date": "2026-12-10",
-      "title": "An Eggcelent Sorting Game — PC release",
+      "title": "An Eggcellent Sorting Game — PC release",
       "platforms": [
         "PC"
       ],
@@ -257090,11 +257492,11 @@
       "summary": "Sort thousands of colorful eggs by matching their patterns in this relaxing organizing game. Turn a giant mess into satisfying order, level up 8 skills, meet quirky characters, and complete quests. No rush, no pressure. Just you and an eggnormous pile of eggs!",
       "cover_image_id": "code86",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/code86.jpg",
-      "source": "https://www.igdb.com/games/an-eggcelent-sorting-game",
+      "source": "https://www.igdb.com/games/an-eggcellent-sorting-game",
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-11-17",
-      "sequence": 0,
+      "sequence": 1,
       "igdb_game_id": 428301,
       "igdb_release_date_ids": [
         993123
@@ -259392,31 +259794,6 @@
       "igdb_release_status": "Early Access"
     },
     {
-      "uid": "754508b8b8792c4725b7d7@game-release-calendar",
-      "date": "2026-12-15",
-      "title": "Mars Gardener",
-      "platforms": [
-        "PC"
-      ],
-      "release_type": "Game",
-      "price": "TBA / not verified",
-      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "Madame Odette, 74, hired for her hedges, must grow a posh suburban lawn on Mars. Sow, water, mow perfect stripes, sell your turf bricks to rich colonists, and weather dust storms, moles and −80 °C nights. The Red Planet will be green.",
-      "cover_image_id": "codbvg",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codbvg.jpg",
-      "source": "https://www.igdb.com/games/mars-gardener",
-      "source_kind": "igdb",
-      "status": "confirmed",
-      "last_verified": "2026-11-10",
-      "sequence": 0,
-      "igdb_game_id": 428735,
-      "igdb_release_date_ids": [
-        988090
-      ],
-      "igdb_updated_at": "2026-11-10T19:40:21+00:00",
-      "igdb_release_status": "Full Release"
-    },
-    {
       "uid": "d0010e20c99749dc87dc5d@game-release-calendar",
       "date": "2026-12-15",
       "title": "Net Raiders",
@@ -259514,6 +259891,31 @@
         991052
       ],
       "igdb_updated_at": "2026-11-14T17:42:17+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "6059d5c3c68ae10231615b@game-release-calendar",
+      "date": "2026-12-15",
+      "title": "Roomies with a Naughty Comic Artist",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "When the manga artist struggles with inspiration, as her assistant, you’ll use \"special methods\" to ignite her creative passion! From daily care to intimate nighttime moments, your bond deepens, unlocking embarrassing scenes and sweet CGs. Experience a thrilling and heart-pounding cohabitation!",
+      "cover_image_id": "codpiq",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpiq.jpg",
+      "source": "https://www.igdb.com/games/roomies-with-a-naughty-comic-artist",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432010,
+      "igdb_release_date_ids": [
+        998436
+      ],
+      "igdb_updated_at": "2026-11-29T17:04:22+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -260171,6 +260573,31 @@
       "igdb_release_status": "Early Access"
     },
     {
+      "uid": "37e5509ced6e4a84160d64@game-release-calendar",
+      "date": "2026-12-17",
+      "title": "The White Lamb: No Shelter",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "《TheWhiteLamb:NoShelter》: Psychological Suspense & Fast-Paced FPS Combat. Control the ego, explore the looping dream of Persona Storm and the traumas of id/superego (Red Cloak/Blue Cloak). Promote reconciliation through words and fateful choices, and uncover the truth.",
+      "cover_image_id": "cobo6b",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobo6b.jpg",
+      "source": "https://www.igdb.com/games/the-white-lamb-no-shelter",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 390074,
+      "igdb_release_date_ids": [
+        998590
+      ],
+      "igdb_updated_at": "2026-11-29T22:09:59+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "0f8f690366e52616ad4e3c@game-release-calendar",
       "date": "2026-12-17",
       "title": "Wagon Keep",
@@ -260193,6 +260620,81 @@
         996956
       ],
       "igdb_updated_at": "2026-11-26T03:34:48+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "257d50c62e249851083000@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Blood Rails",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "An armored train, a straight track across a dead continent, and a horde that never stops chasing you. Turn your train into a fortress, loot abandoned villages and decide whether the next kilometer is worth the risk.",
+      "cover_image_id": "codgtr",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codgtr.jpg",
+      "source": "https://www.igdb.com/games/blood-rails",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431616,
+      "igdb_release_date_ids": [
+        998589
+      ],
+      "igdb_updated_at": "2026-11-29T22:09:35+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "ddaecd8ea29806f6d0abeb@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Bloom & Dine",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Bloom & Dine is a cozy chaos cooking game on a match-3 board. Match ingredients to fire up the stoves, fit each dish onto the board and serve it before your guest's patience runs out. Work your way through a few kitchens over 99 in-game days, from a tiny pizzeria to a grill terrace by the sea, with bonus puzzle days and hidden object levels along the way.",
+      "cover_image_id": "cod7h7",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod7h7.jpg",
+      "source": "https://www.igdb.com/games/bloom-and-dine",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 424286,
+      "igdb_release_date_ids": [
+        998585
+      ],
+      "igdb_updated_at": "2026-11-29T22:06:00+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "2dd51993e30128e1077323@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Dominoir",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Dominoir is a strategic domino roguelike where every tile can trigger explosive combos. Build powerful upgrades, manipulate the board, and chain massive scores in a stylish noir casino. Think Balatro meets Dominoes.",
+      "cover_image_id": "cobtx3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobtx3.jpg",
+      "source": "https://www.igdb.com/games/dominoir",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 396033,
+      "igdb_release_date_ids": [
+        998583
+      ],
+      "igdb_updated_at": "2026-11-29T22:05:15+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -260221,6 +260723,81 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "bd5d830dfa76eab7097c50@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Drunken Hog",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Drunken Hog is a story-driven pub management game focused on brewing, running a bar, and narrative depth. It is set in a small open city where you are free to explore, meet locals, and uncover the story at your own pace.",
+      "cover_image_id": "coc9ip",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc9ip.jpg",
+      "source": "https://www.igdb.com/games/drunken-hog",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 385950,
+      "igdb_release_date_ids": [
+        998579
+      ],
+      "igdb_updated_at": "2026-11-29T22:04:08+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "754508b8b8792c4725b7d7@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Mars Gardener",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Madame Odette, 74, hired for her hedges, must grow a posh suburban lawn on Mars. Sow, water, mow perfect stripes, sell your turf bricks to rich colonists, and weather dust storms, moles and −80 °C nights. The Red Planet will be green.",
+      "cover_image_id": "codbvg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codbvg.jpg",
+      "source": "https://www.igdb.com/games/mars-gardener",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 428735,
+      "igdb_release_date_ids": [
+        998588
+      ],
+      "igdb_updated_at": "2026-11-29T22:09:12+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "672855b5b8eda3a232f826@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Rage Trip",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Rage Trip is a 2D pixel art precision platformer featuring six levels filled with spikes, saws, flames, and moving platforms. Players navigate obstacles, collect cherries, and reach the finish while prerecorded voice taunts react to their failures and level completions. The game includes a solo campaign and two multiplayer modes for 2–4 players. In Friend Race, players compete to finish first, with individual…",
+      "cover_image_id": "codach",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codach.jpg",
+      "source": "https://www.igdb.com/games/rage-trip",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 427348,
+      "igdb_release_date_ids": [
+        998586
+      ],
+      "igdb_updated_at": "2026-11-29T22:10:10+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "3f231402ee56b0f76849f9@game-release-calendar",
       "date": "2026-12-18",
       "title": "Stay Live: Ghost Viewers",
@@ -260243,6 +260820,31 @@
         996045
       ],
       "igdb_updated_at": "2026-11-25T05:41:07+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "0f34477c9f3ad0988b3e14@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "Sugar Service",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Sugar Service is an 18+, sex-positive, free-roam visual novel that mixes dating-sim elements with life-sim mechanics. Built in Ren’Py, it explores intimacy, identity, and the hustle of navigating the modern sex work industry — all through a blend of storytelling, strategy, and connection. You and your long-time crush team up to launch a startup that combines a Rent-a-Partner service with a Camgirl Agency. It’s an…",
+      "cover_image_id": "coax1z",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coax1z.jpg",
+      "source": "https://www.igdb.com/games/sugar-service",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 379590,
+      "igdb_release_date_ids": [
+        998575
+      ],
+      "igdb_updated_at": "2026-11-29T21:58:04+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -260319,6 +260921,31 @@
       ],
       "igdb_updated_at": "2026-10-25T23:21:03+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "e60bfeee2bff54f0ccf7f1@game-release-calendar",
+      "date": "2026-12-18",
+      "title": "The Industrial Council",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "source": "https://www.igdb.com/games/the-industrial-council",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 390348,
+      "igdb_release_date_ids": [
+        998580
+      ],
+      "igdb_updated_at": "2026-11-29T22:04:52+00:00",
+      "igdb_release_status": "Full Release",
+      "summary": "A cozy AI driven game where you play a journalist in a steampunk fantasy city. Change is coming to Raversul, and with the help of your imp and your newspaper you will play a powerful role in shaping it. Solve mysteries, uncover stories, and shape politics in this revolutionary new game.",
+      "cover_image_id": "cobjr7",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobjr7.jpg"
     },
     {
       "uid": "0b27df1cddc42302498e27@game-release-calendar",
@@ -260440,6 +261067,181 @@
       "igdb_release_status": null
     },
     {
+      "uid": "7ea8d0022c5dd2606fd0ab@game-release-calendar",
+      "date": "2026-12-21",
+      "title": "Donkey Jump: In the Loop",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "source": "https://www.igdb.com/games/donkey-jump-in-the-loop",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 2,
+      "igdb_game_id": 364883,
+      "igdb_release_date_ids": [
+        998561
+      ],
+      "igdb_updated_at": "2026-11-29T21:42:37+00:00",
+      "igdb_release_status": "Full Release",
+      "summary": "Jump, build, and survive! Guide a goofy donkey through endless loops with card-based paths and unpredictable challenges.",
+      "cover_image_id": "coadwc",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coadwc.jpg"
+    },
+    {
+      "uid": "2e45dc8bed7ffa2f392973@game-release-calendar",
+      "date": "2026-12-21",
+      "title": "Homeguard",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A casual strategy game. Build your fortress by day and defend it by night.",
+      "cover_image_id": "cod4j3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod4j3.jpg",
+      "source": "https://www.igdb.com/games/homeguard",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 423249,
+      "igdb_release_date_ids": [
+        998572
+      ],
+      "igdb_updated_at": "2026-11-29T21:56:04+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "8d8eff4bd32528acc3d641@game-release-calendar",
+      "date": "2026-12-21",
+      "title": "Kill or Be Killed",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Kill or Be Killed is a fast-paced action combat game where deadly combos and quick thinking decide who survives. Outsmart your opponents, punish their mistakes, and master your next move in multiplayer PvP or sharpen your skills solo against bots.",
+      "cover_image_id": "cod793",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod793.jpg",
+      "source": "https://www.igdb.com/games/kill-or-be-killed--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 424934,
+      "igdb_release_date_ids": [
+        998574
+      ],
+      "igdb_updated_at": "2026-11-29T21:56:50+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "427e3193f836cbb5b30482@game-release-calendar",
+      "date": "2026-12-21",
+      "title": "Oceanarium Fishing",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A relaxing fishing and island life sim where you sail into the ocean, upgrade your boat and rod, and choose to sell your catch or display rare fish in a giant show aquarium on your own island.",
+      "cover_image_id": "cobjdd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobjdd.jpg",
+      "source": "https://www.igdb.com/games/oceanarium-fishing",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 390067,
+      "igdb_release_date_ids": [
+        998565
+      ],
+      "igdb_updated_at": "2026-11-29T21:47:52+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "95bdc702d4b2a17e9e04cd@game-release-calendar",
+      "date": "2026-12-21",
+      "title": "Rainbow Tower Defense",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Rainbow Tower Defense flips traditional tower defense mechanics on their head by removing direct tower attacks entirely. Instead, the connecting lines drawn between towers act as the primary weapon and line of defense. Both towers and monsters possess three primary colors, and linking towers inherits or blends these colors into new hues along the connecting line. To defeat incoming waves, players must strategically…",
+      "cover_image_id": "cocu19",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocu19.jpg",
+      "source": "https://www.igdb.com/games/rainbow-tower-defense",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 416287,
+      "igdb_release_date_ids": [
+        998567
+      ],
+      "igdb_updated_at": "2026-11-29T21:48:27+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "a1592256adf8193bdb7c68@game-release-calendar",
+      "date": "2026-12-21",
+      "title": "The Dowsing",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "You have entered a sealed gold mine, dreaming of a fortune. All you can rely on is your dowsing rod. Is it gold that lies beyond your reaction, or is it......?",
+      "cover_image_id": "codqgw",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codqgw.jpg",
+      "source": "https://www.igdb.com/games/the-dowsing",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 369085,
+      "igdb_release_date_ids": [
+        998562
+      ],
+      "igdb_updated_at": "2026-11-29T22:05:57+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "c58d044f635f19be060940@game-release-calendar",
+      "date": "2026-12-22",
+      "title": "Bubbits",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Pop your way to victory in a colorful next generation Bubble Shooter. Perfect for casual and competitive players alike! Compete in a 25 Player Battle Royale, Play VS with friends or go Solo. Customize your Playfield, unleash Power Ups and experience crazy battle events that shake up the game!",
+      "cover_image_id": "co9ndz",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co9ndz.jpg",
+      "source": "https://www.igdb.com/games/bubbits",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 319971,
+      "igdb_release_date_ids": [
+        998547
+      ],
+      "igdb_updated_at": "2026-11-29T21:29:38+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "1bcdd478a49a1a18d4e2c5@game-release-calendar",
       "date": "2026-12-22",
       "title": "DeckTerra",
@@ -260463,6 +261265,31 @@
       ],
       "igdb_updated_at": "2026-10-28T06:55:34+00:00",
       "igdb_release_status": null
+    },
+    {
+      "uid": "d1a33678a217e6bf7efac3@game-release-calendar",
+      "date": "2026-12-22",
+      "title": "Farm of the Unseen",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Something is wrong on this farm. Shadows and horrors lurk in its corners, waiting as you uncover buried secrets and solve twisted puzzles. Explore lakes, stables, and fields. Wander through mazes and cursed chambers. The unseen are waiting. They have always known you were coming.",
+      "cover_image_id": null,
+      "cover_url": null,
+      "source": "https://www.igdb.com/games/farm-of-the-unseen",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 353382,
+      "igdb_release_date_ids": [
+        998549
+      ],
+      "igdb_updated_at": "2026-11-29T21:30:05+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "bd3e54b1d332b85bcc822e@game-release-calendar",
@@ -260515,6 +261342,181 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "b16fb3b8ac3e88c7cd54da@game-release-calendar",
+      "date": "2026-12-22",
+      "title": "The Gastarbeiters",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "The Gastarbeiters is a 1-5 player co-op game about building when the whole world is against you. Raise a house through explosions, assaults, and raging storms. Will you complete the construction and survive?",
+      "cover_image_id": "cocpn8",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocpn8.jpg",
+      "source": "https://www.igdb.com/games/the-gastarbeiters",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 414029,
+      "igdb_release_date_ids": [
+        998557
+      ],
+      "igdb_updated_at": "2026-11-29T21:40:18+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "9a781d7d89a72fe3e02b23@game-release-calendar",
+      "date": "2026-12-22",
+      "title": "Wildseed",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A relaxing game where you grow plants and attract creatures as you build your garden. Keep your creatures happy and your plants healthy, find rare variants, and discover the ancient secrets your garden holds - one seed at a time.",
+      "cover_image_id": "coa5z0",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coa5z0.jpg",
+      "source": "https://www.igdb.com/games/wildseed",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 356170,
+      "igdb_release_date_ids": [
+        998556
+      ],
+      "igdb_updated_at": "2026-11-29T21:39:58+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "01549c4336ec87b9519b39@game-release-calendar",
+      "date": "2026-12-23",
+      "title": "F-2 Missions: Case One",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A physics-based flight sim with authentic handling: the JASDF's F-2 over a true-to-scale Japan. Train from takeoffs to low-level valley runs, then fly scrambles, formation and refueling, carrier launches and traps, and live-fire air, ground and sea training. VR support is planned.",
+      "cover_image_id": "codajo",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codajo.jpg",
+      "source": "https://www.igdb.com/games/f-2-missions-case-one",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 427600,
+      "igdb_release_date_ids": [
+        998544
+      ],
+      "igdb_updated_at": "2026-11-29T21:29:06+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "a939d645ee5865cffec119@game-release-calendar",
+      "date": "2026-12-23",
+      "title": "Fantasy Wars: Endless Heroes",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Fantasy Wars: Endless Heroes is a turn-based tactical strategy game. You lead a team of mercenaries from different races, each with unique skills. Explore a randomly generated fantasy world, recruit defeated enemies, capture pets, challenge demon lords, or conquer the world step by step.",
+      "cover_image_id": "codcn3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codcn3.jpg",
+      "source": "https://www.igdb.com/games/fantasy-wars-endless-heroes",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 390601,
+      "igdb_release_date_ids": [
+        998539
+      ],
+      "igdb_updated_at": "2026-11-29T21:00:13+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "65415dfbf6f005d4cf27e6@game-release-calendar",
+      "date": "2026-12-23",
+      "title": "Shake",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "“Shake” is an action game where players control a slice of salmon and aim to reach the goal. The game features physics-based movement, where the character easily rolls, requiring players to carefully manage jumps, balance, and positioning. Players can use a “freshness” gauge to stick to walls and floors, helping stabilize movement. Mastering both careful control and bold decision-making is key to reaching the goal.",
+      "cover_image_id": "cobzqp",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobzqp.jpg",
+      "source": "https://www.igdb.com/games/shake--2",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 399840,
+      "igdb_release_date_ids": [
+        998540
+      ],
+      "igdb_updated_at": "2026-11-29T21:01:09+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "2cdd11d35576dd1219c437@game-release-calendar",
+      "date": "2026-12-23",
+      "title": "Silent Authority: Blood & Bourbon",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Strategy meets action RPG in the 1920s New York underworld of crime. Collect protection money, trade, and expand your criminal empire while leading your crew in brutal tactical combat. Rule the city with cunning diplomacy or pure bloodshed.",
+      "cover_image_id": "coct11",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coct11.jpg",
+      "source": "https://www.igdb.com/games/silent-authority-blood-and-bourbon",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 415876,
+      "igdb_release_date_ids": [
+        998543
+      ],
+      "igdb_updated_at": "2026-11-29T21:27:34+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "750f5d3a782aa2c8480fc7@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "Bros of Bench",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "source": "https://www.igdb.com/games/bros-of-bench",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 404150,
+      "igdb_release_date_ids": [
+        998536
+      ],
+      "igdb_updated_at": "2026-11-29T20:58:50+00:00",
+      "igdb_release_status": "Full Release",
+      "summary": "Bros of Bench is a chaotic co-op platformer where two players form a dumbbell connected by an adjustable bar. Alternate between lifting each other and flying with jetpacks while mastering coordination, physics, and timing.",
+      "cover_image_id": "coc606",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc606.jpg"
+    },
+    {
       "uid": "fa92338b230c7a77f7f99e@game-release-calendar",
       "date": "2026-12-24",
       "title": "Dendron 64",
@@ -260540,6 +261542,31 @@
       "igdb_release_status": null
     },
     {
+      "uid": "1c269eaa2093d6f5ca4baf@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "Exorcist",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Exorcist is a first-person horror role-playing game where players step into the shoes of an exorcist, visit haunted locations, follow clues, complete specific tasks, and gradually uncover the truth behind the haunting",
+      "cover_image_id": "cod4ig",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod4ig.jpg",
+      "source": "https://www.igdb.com/games/exorcist--3",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 411051,
+      "igdb_release_date_ids": [
+        998537
+      ],
+      "igdb_updated_at": "2026-11-29T20:59:06+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "dda306b0361bfeec803966@game-release-calendar",
       "date": "2026-12-24",
       "title": "Gnom",
@@ -260562,6 +261589,31 @@
         979992
       ],
       "igdb_updated_at": "2026-10-19T09:00:25+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "900c4c502ae459ed0b5d40@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "Hyper Drill",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Hyper Drill is a speedrunning runner game, where you fly at supersonic speed and destroy everything in your path. Drill through any obstacle, jump between different galaxies, and uncover the mysteries of the universe.",
+      "cover_image_id": "co7hf1",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co7hf1.jpg",
+      "source": "https://www.igdb.com/games/hyper-drill",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 224612,
+      "igdb_release_date_ids": [
+        998531
+      ],
+      "igdb_updated_at": "2026-11-29T20:57:44+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -260590,6 +261642,31 @@
       "igdb_release_status": null
     },
     {
+      "uid": "7a98e509d140f029fe7f5b@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "Loopr",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A fast-paced puzzle platformer where you must loop through variations of the same level in order to win! Collect artifacts to make the previously impossible actually possible.",
+      "cover_image_id": "coborg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coborg.jpg",
+      "source": "https://www.igdb.com/games/loopr",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 391163,
+      "igdb_release_date_ids": [
+        998534
+      ],
+      "igdb_updated_at": "2026-11-29T20:58:27+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "4127b7436e467b14c8d818@game-release-calendar",
       "date": "2026-12-24",
       "title": "Love D3ath Love",
@@ -260612,6 +261689,31 @@
         985099
       ],
       "igdb_updated_at": "2026-11-03T07:49:04+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "e77ab078336bef998591e7@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "No Return Address",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Night shift at a distribution center. Ordinary packages go forward, strange ones go to reject. Just dont make a mistake when the boxes start containing things that should never be there.",
+      "cover_image_id": "cocm7l",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocm7l.jpg",
+      "source": "https://www.igdb.com/games/no-return-address",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 412207,
+      "igdb_release_date_ids": [
+        998538
+      ],
+      "igdb_updated_at": "2026-11-29T20:59:56+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -260692,6 +261794,131 @@
       "igdb_release_status": "Early Access"
     },
     {
+      "uid": "b8ae6b555eef0b92acbd91@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "The Echo of MeMe: For You Adrift in the Sea of Reveries",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Welcome to the Meme Space—a dream of scattered fragments. Cross the plains, descend to the deep-sea city, link time, and ride to the Silver River. A denpa-style roaming text adventure, made for you.",
+      "cover_image_id": "codpzw",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codpzw.jpg",
+      "source": "https://www.igdb.com/games/the-echo-of-meme-for-you-adrift-in-the-sea-of-reveries",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 432020,
+      "igdb_release_date_ids": [
+        998454
+      ],
+      "igdb_updated_at": "2026-11-29T19:06:03+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "d6a25f8313edf41e4c68e3@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "The Mortal",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": null,
+      "cover_image_id": "coapo5",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coapo5.jpg",
+      "source": "https://www.igdb.com/games/the-mortal",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 374378,
+      "igdb_release_date_ids": [
+        998533
+      ],
+      "igdb_updated_at": "2026-11-29T20:58:06+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "f25831cba042903311785c@game-release-calendar",
+      "date": "2026-12-25",
+      "title": "Alderun — PC release",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Alderun is a free-to-play fantasy strategy RPG that blends real-time strategy with MOBA-style hero combat. Players choose a hero, such as a holy knight, a dark summoner, or a marksman with a wolf companion, then level up, learn skills, and buy gear from merchants while leading an army across a variety of battlegrounds. Solo modes include defending a fortress against waves of enemies and bosses, building towers to…",
+      "cover_image_id": "cod71e",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod71e.jpg",
+      "source": "https://www.igdb.com/games/alderun",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 424945,
+      "igdb_release_date_ids": [
+        998529
+      ],
+      "igdb_updated_at": "2026-11-29T20:56:20+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "10d5fbf52c743dfa88094d@game-release-calendar",
+      "date": "2026-12-25",
+      "title": "Asteroid Patrol",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Bang bang! Shoot raining asteroids, dodge attacks of flying insects and battle against huge weird monsters! Gain exp, level up, pick perk and then rinse & repeat. Story? Nobody cares. If you are looking for a difficult and punishing game, don't leave without playing this one.",
+      "cover_image_id": "cobk0q",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobk0q.jpg",
+      "source": "https://www.igdb.com/games/asteroid-patrol",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 390560,
+      "igdb_release_date_ids": [
+        998527
+      ],
+      "igdb_updated_at": "2026-11-29T20:55:17+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "3bb46055b813bfa3378a6d@game-release-calendar",
+      "date": "2026-12-25",
+      "title": "Cartomancy",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "JRPG style experience with hints of team building and strategy. Uncover a metaphysical mystery from an unlikely inheritance. Cipher the code and face the powers that may be.",
+      "cover_image_id": "cob3nf",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cob3nf.jpg",
+      "source": "https://www.igdb.com/games/cartomancy",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 382554,
+      "igdb_release_date_ids": [
+        998496
+      ],
+      "igdb_updated_at": "2026-11-29T20:07:56+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "986be5b6b72214cd4a73be@game-release-calendar",
       "date": "2026-12-25",
       "title": "Dramatical Murder Re:code - Nitro Archive",
@@ -260742,6 +261969,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "0410be83bb5151237633b1@game-release-calendar",
+      "date": "2026-12-25",
+      "title": "Lawless Streets",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Build your own criminal empire and dominate the city’s underworld. Command your soldiers, capture territories, expand your businesses, and make choices that will shape your future.",
+      "cover_image_id": "cocbzz",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocbzz.jpg",
+      "source": "https://www.igdb.com/games/lawless-streets",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 408459,
+      "igdb_release_date_ids": [
+        998497
+      ],
+      "igdb_updated_at": "2026-11-29T20:08:39+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
       "uid": "b3d6c2f292da5aecd7ced2@game-release-calendar",
       "date": "2026-12-25",
       "title": "Makina",
@@ -260765,6 +262017,31 @@
       ],
       "igdb_updated_at": "2026-11-09T18:42:46+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "2fc39121715bfe0c07588a@game-release-calendar",
+      "date": "2026-12-25",
+      "title": "Null",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "NULL is a first person psychological horror game about grief, obsession and what happens when love refuses to accept an ending. You explore a neighbourhood that stopped behaving like one. You talk to people who seem completely normal until they turn and look at you in a way that makes you wish they hadn't. You find what was left behind by someone who could not say goodbye. And slowly the picture forms — what…",
+      "cover_image_id": "coc1or",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc1or.jpg",
+      "source": "https://www.igdb.com/games/null--3",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 401139,
+      "igdb_release_date_ids": [
+        998528
+      ],
+      "igdb_updated_at": "2026-11-29T20:55:46+00:00",
+      "igdb_release_status": "Early Access"
     },
     {
       "uid": "0365f3069362dacdad77bf@game-release-calendar",
@@ -260892,6 +262169,56 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "e69034e56f273f1293f538@game-release-calendar",
+      "date": "2026-12-28",
+      "title": "FishInc",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A minimalist incremental fishing game about mastering the sea. Time your strikes, chain perfect hits, build your boat, and design powerful trophy loadouts to survive increasingly chaotic runs.",
+      "cover_image_id": "cod6fg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod6fg.jpg",
+      "source": "https://www.igdb.com/games/fishinc",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 424458,
+      "igdb_release_date_ids": [
+        998456
+      ],
+      "igdb_updated_at": "2026-11-29T18:04:20+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "30e671572f109eb06aeb6c@game-release-calendar",
+      "date": "2026-12-28",
+      "title": "Plobania 47/B",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Immortality is not a blessing, it is a burden. As Milton Clarke, you work at the 47/B Mandatory Sleep Hospital, review documents, surf the internet, and decide who will no longer exist. You don’t kill anyone. You only “put them to sleep.” The rules are clear. Every decision has consequences.",
+      "cover_image_id": "coc0cy",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc0cy.jpg",
+      "source": "https://www.igdb.com/games/plobania-47-slash-b",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 2,
+      "igdb_game_id": 400286,
+      "igdb_release_date_ids": [
+        998525
+      ],
+      "igdb_updated_at": "2026-11-29T20:50:45+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "08e4cd45017e857db3e665@game-release-calendar",
       "date": "2026-12-28",
       "title": "Rest Stop",
@@ -260915,6 +262242,156 @@
       "summary": "Abandoned and alone at a highway rest stop in the middle of the Appalachian Mountains, the night breeze begins to caress your cheek. The scent of wet pine whispers that you’re home. The taste of iron in your mouth reminds you that you can’t stay here forever.",
       "cover_image_id": "coc6dc",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc6dc.jpg"
+    },
+    {
+      "uid": "e1c14a077719ffb88a4b54@game-release-calendar",
+      "date": "2026-12-28",
+      "title": "Senti Metrica",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "“If you are not loved, you won’t survive—” A girl slowly turning into a monster, and the “Metrica” who hunt her. A survival otome game where you waver between reason and instinct.",
+      "cover_image_id": "cod5gd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod5gd.jpg",
+      "source": "https://www.igdb.com/games/senti-metrica",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 423893,
+      "igdb_release_date_ids": [
+        998526
+      ],
+      "igdb_updated_at": "2026-11-29T20:51:32+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "1ef72990a0a1f74c241989@game-release-calendar",
+      "date": "2026-12-29",
+      "title": "Delivery Survivors",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Delivery Survivors is a survivor-like action roguelite game. Gather powerful relics and weapons, level up your character, create unique builds and slaughter your way through endless minions and bosses in the dungeon.",
+      "cover_image_id": "cocniy",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocniy.jpg",
+      "source": "https://www.igdb.com/games/delivery-survivors",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 412913,
+      "igdb_release_date_ids": [
+        998520
+      ],
+      "igdb_updated_at": "2026-11-29T20:43:56+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "b519161a8b7be12c3bb195@game-release-calendar",
+      "date": "2026-12-29",
+      "title": "Dustbloom",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Team up with friends in this 1-4 player co-op survival game. Build a massive mobile base, automate your production, and terraform a dead red desert into a lush green world. Craft weapons to survive nightly skeleton attacks and uncover the dark mystery of the lost 14th team.",
+      "cover_image_id": "cocs13",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocs13.jpg",
+      "source": "https://www.igdb.com/games/dustbloom",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 415355,
+      "igdb_release_date_ids": [
+        998522
+      ],
+      "igdb_updated_at": "2026-11-29T20:48:23+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "6be0796e4fcce123de8409@game-release-calendar",
+      "date": "2026-12-29",
+      "title": "Overbooked",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "In this Roguelike deckbuilder, arrange rooms for eccentric animal guests under overbooking pressure to meet KPIs. Upgrade rooms with furniture, and squeeze in your freeloading Panda Manager at peak capacity.",
+      "cover_image_id": "coco76",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coco76.jpg",
+      "source": "https://www.igdb.com/games/overbooked",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 413044,
+      "igdb_release_date_ids": [
+        998521
+      ],
+      "igdb_updated_at": "2026-11-29T20:45:34+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "4c8e3b87e6ab1a5bfc7964@game-release-calendar",
+      "date": "2026-12-29",
+      "title": "Recycle Shop Eco",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "3-Match Puzzle × Human Observation × Horror Novel Recycle Shop ECO is a binary art style 3-match puzzle and horror novel game. Fulfill customers' requests, gather information about them, and explore a hidden world of horror.",
+      "cover_image_id": "coctez",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coctez.jpg",
+      "source": "https://www.igdb.com/games/recycle-shop-eco",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 415993,
+      "igdb_release_date_ids": [
+        998524
+      ],
+      "igdb_updated_at": "2026-11-29T20:48:53+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "58cc2665b5c71690c460b1@game-release-calendar",
+      "date": "2026-12-29",
+      "title": "Talescape",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Talescape is a world for storytellers and dreamers. Create interactive stories without coding, publish them across platforms, and explore tales that move you, make you think, and stay with you long after they end.",
+      "cover_image_id": "coawtt",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coawtt.jpg",
+      "source": "https://www.igdb.com/games/talescape",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 379423,
+      "igdb_release_date_ids": [
+        998517
+      ],
+      "igdb_updated_at": "2026-11-29T20:43:34+00:00",
+      "igdb_release_status": "Early Access"
     },
     {
       "uid": "f25ab4af9c88149daebe8f@game-release-calendar",
@@ -260942,6 +262419,181 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "3d5493b7a6940ccb993c07@game-release-calendar",
+      "date": "2026-12-30",
+      "title": "Chess of the Hidden Gates",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Chess of the Hidden Gates fuses roguelike deckbuilding with the footwork of Chinese chess—every card in your hand is a move, and every move decides who gets taken. The world is a board; everything is a piece. Outmaneuver ancient spirits square by square: victory takes more than raw power—it takes position. The battle of Zhuolu never ended; its endgame lies locked behind the Eight Gates, and you are the last player…",
+      "cover_image_id": "cockxh",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cockxh.jpg",
+      "source": "https://www.igdb.com/games/chess-of-the-hidden-gates",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 411218,
+      "igdb_release_date_ids": [
+        998515
+      ],
+      "igdb_updated_at": "2026-11-29T20:35:25+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "2d4f319e7d2a825818f22d@game-release-calendar",
+      "date": "2026-12-30",
+      "title": "Crown Control",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Tactical roguelike deckbuilder: play solo or in online co-op with up to 4 players. Choose your character, level up your class, collect and play cards to attack, defend, heal, summon allies, place traps, and alter the terrain in turn-based isometric battles to overthrow a tyrant king.",
+      "cover_image_id": "cocir8",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocir8.jpg",
+      "source": "https://www.igdb.com/games/crown-control",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 407228,
+      "igdb_release_date_ids": [
+        998514
+      ],
+      "igdb_updated_at": "2026-11-29T20:32:00+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "da30a513d18abd946c859e@game-release-calendar",
+      "date": "2026-12-30",
+      "title": "Crystal Surge",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Crystal Surge is a top-down extraction shooter with roguelite elements. Scavenge ruins, combine gear and random blessings, plan routes and deploy turrets. Fight with guns and powers, then extract to trade loot and grow stronger. Leave now or face a boss? Die and lose everything you carry.",
+      "cover_image_id": "cod9mr",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod9mr.jpg",
+      "source": "https://www.igdb.com/games/crystal-surge",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 426901,
+      "igdb_release_date_ids": [
+        998485
+      ],
+      "igdb_updated_at": "2026-11-29T20:06:51+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "32cc4e798ad70fae7bc172@game-release-calendar",
+      "date": "2026-12-30",
+      "title": "DineInn",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "You suddenly get a call that your father has gone missing and this Inn is all that he left behind for you. You must now work at DineInn and handle all operations from Cooking to maintaining the building. Restore the DineInn and uncover its secrets! You arrive at an abandoned motel and you are now the manager, the Chef and the owner. Start cooking!",
+      "cover_image_id": "co9z92",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co9z92.jpg",
+      "source": "https://www.igdb.com/games/dineinn",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 343434,
+      "igdb_release_date_ids": [
+        998507
+      ],
+      "igdb_updated_at": "2026-11-29T20:26:23+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "bb75166d559a52432c4e52@game-release-calendar",
+      "date": "2026-12-30",
+      "title": "Tiara",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Tiara is an exploration-focused narrative game where you play through a number of days (and dream through a number of nights) to uncover the story of Tiara's life. The game takes place over an eventful month after Tiara has decided not to pursue the life her father wants from her any longer. As you play through the days you'll encounter strange situations and surreal dreams with many mysteries to work out. Each day…",
+      "cover_image_id": "coaocp",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coaocp.jpg",
+      "source": "https://www.igdb.com/games/tiara",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 373276,
+      "igdb_release_date_ids": [
+        998512
+      ],
+      "igdb_updated_at": "2026-11-29T20:30:52+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "e6fbbadfc4a8b80f0369bc@game-release-calendar",
+      "date": "2026-12-30",
+      "title": "Train Cargo: Nightshift",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Unload trains, sort and package shipments, and keep the yard efficient. In Train Cargo Simulator, your performance keeps the company running and that's exactly how it should be.",
+      "cover_image_id": "coapqu",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coapqu.jpg",
+      "source": "https://www.igdb.com/games/train-cargo-nightshift",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 374159,
+      "igdb_release_date_ids": [
+        998510
+      ],
+      "igdb_updated_at": "2026-11-29T20:27:33+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "58322eb398899633ee0429@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Annie's Dineinn",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "DineInn is a cooking game where you manage a kitchen and motel while maintaining a relationship with your daughter and the local communities. Your choices and decisions show impact in the real world. Work hard through the tough times and restore the building for a grand opening. The gameplay can be described as a combination of elements from farming, poultry, cooking, cleaning, inventory management, restoration,etc…",
+      "cover_image_id": "cocv4w",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocv4w.jpg",
+      "source": "https://www.igdb.com/games/annies-dineinn",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 416982,
+      "igdb_release_date_ids": [
+        998505
+      ],
+      "igdb_updated_at": "2026-11-29T20:24:08+00:00",
+      "igdb_release_status": "Early Access"
+    },
+    {
       "uid": "77f5018c3a35c381961e4e@game-release-calendar",
       "date": "2026-12-31",
       "title": "Aposis: Infinity Hero",
@@ -260965,6 +262617,31 @@
       ],
       "igdb_updated_at": "2026-10-31T09:01:12+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "4b467f7c2bb9f8f7500134@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Beatcore Zero",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "source": "https://www.igdb.com/games/beatcore-zero",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 405143,
+      "igdb_release_date_ids": [
+        998502
+      ],
+      "igdb_updated_at": "2026-11-29T20:22:03+00:00",
+      "igdb_release_status": "Full Release",
+      "summary": "Try Beatcore for free! A simple rhythm game where you hit beats as they come down the lanes. This version does not permit access to the workshop.",
+      "cover_image_id": "cocclb",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocclb.jpg"
     },
     {
       "uid": "9c7ec429451ed68df0f174@game-release-calendar",
@@ -261077,6 +262754,31 @@
       "igdb_release_status": null
     },
     {
+      "uid": "827d98b8c0145e628f665c@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Computer Manufacturer",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "source": "https://www.igdb.com/games/computer-manufacturer",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 2,
+      "igdb_game_id": 348901,
+      "igdb_release_date_ids": [
+        998509
+      ],
+      "igdb_updated_at": "2026-11-29T20:27:01+00:00",
+      "igdb_release_status": "Early Access",
+      "summary": "Develop your computer empire, control costs, and increase profits. Decide whether to develop hardware in-house or purchase it, and whether to prioritize cost-effectiveness or pursue higher profits. The choices are all up to you.",
+      "cover_image_id": "co9ynz",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co9ynz.jpg"
+    },
+    {
       "uid": "ce346c395a1cc4592cbcea@game-release-calendar",
       "date": "2026-12-31",
       "title": "Dimension Contortion Lover!!",
@@ -261125,6 +262827,56 @@
       "summary": "Lead your team of divine allies to victory in this roguelike autobattler. Position your units, unleash their unique powers, and outsmart rivals in this asynchronous multiplayer competition.",
       "cover_image_id": "cobunc",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobunc.jpg"
+    },
+    {
+      "uid": "32b9c4b7fdab55611fa3c5@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Droid Escape",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "In this adventure, help Droid 07 to overcome challenges, discover mysteries and free your friend from the miniaigas.",
+      "cover_image_id": "co5hlq",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co5hlq.jpg",
+      "source": "https://www.igdb.com/games/droid-escape",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 192930,
+      "igdb_release_date_ids": [
+        998498
+      ],
+      "igdb_updated_at": "2026-11-29T20:09:59+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "fc6245fc8fe193b87c2185@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Farming With Lasers",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "source": "https://www.igdb.com/games/farming-with-lasers",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 389365,
+      "igdb_release_date_ids": [
+        998500
+      ],
+      "igdb_updated_at": "2026-11-29T20:11:01+00:00",
+      "igdb_release_status": "Full Release",
+      "summary": "Incinerate various pests with your giant laser, as you grow your farm. Purchase incremental upgrades to expedite the process.",
+      "cover_image_id": "cobi37",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobi37.jpg"
     },
     {
       "uid": "17cdda404770ae25c1ec51@game-release-calendar",
@@ -261183,6 +262935,31 @@
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocnfn.jpg"
     },
     {
+      "uid": "f7c0a61383c88ca2444441@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Iskra",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "You take on the role of Alice, who wanders through a dark forest in search of a way out. On her journey she meets many figures each one a reflection of her own personality, an echo of her fears, and a manifestation of her subconscious.",
+      "cover_image_id": "cod42a",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod42a.jpg",
+      "source": "https://www.igdb.com/games/iskra",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 2,
+      "igdb_game_id": 422872,
+      "igdb_release_date_ids": [
+        998506
+      ],
+      "igdb_updated_at": "2026-11-29T20:24:46+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "8be595025374735b33c343@game-release-calendar",
       "date": "2026-12-31",
       "title": "Jump Frog",
@@ -261231,6 +263008,56 @@
       ],
       "igdb_updated_at": "2026-11-09T06:19:40+00:00",
       "igdb_release_status": "Early Access"
+    },
+    {
+      "uid": "c2bd28ab3a4de6bb9877e3@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Maid In Wonderland",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Your fate, your duty, your - - - - - - - / - - - -.",
+      "cover_image_id": "co8tms",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co8tms.jpg",
+      "source": "https://www.igdb.com/games/maid-in-wonderland",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 258165,
+      "igdb_release_date_ids": [
+        998499
+      ],
+      "igdb_updated_at": "2026-11-29T20:10:26+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "104e951b502e45ea797fef@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Oops, No Floor!",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Bring your own floor in a chaotic co-op platformer for 1–4 players. Carry, throw and place floor panels, spring over gaps, dodge factory machinery and a claw-armed robot, and pull your friends out of trouble before the clock runs out.",
+      "cover_image_id": "cod2w3",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod2w3.jpg",
+      "source": "https://www.igdb.com/games/oops-no-floor",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 421179,
+      "igdb_release_date_ids": [
+        998501
+      ],
+      "igdb_updated_at": "2026-11-29T20:35:22+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "b9bdfe96b015d60b69b46b@game-release-calendar",
@@ -261369,6 +263196,31 @@
       ],
       "igdb_updated_at": "2025-10-24T07:40:41+00:00",
       "igdb_release_status": null
+    },
+    {
+      "uid": "25db5c3af3385f39957dda@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "Tile & Error",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A word-game roguelite. Place words to crack escalating score targets, enchant single tiles until they detonate, freeze or pay gold, and tilt the whole board when nothing fits. Bosses rewrite the rules, the shop rebuilds your bag, and every run digs deeper into the alphabet.",
+      "cover_image_id": "cocpdy",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocpdy.jpg",
+      "source": "https://www.igdb.com/games/tile-and-error--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 1,
+      "igdb_game_id": 413899,
+      "igdb_release_date_ids": [
+        998503
+      ],
+      "igdb_updated_at": "2026-11-29T20:23:30+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "ab08c0afe8548378d557ad@game-release-calendar",
@@ -261619,6 +263471,31 @@
       ],
       "igdb_updated_at": "2026-10-19T05:17:23+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "0956cf2ca1680722f903a2@game-release-calendar",
+      "date": "2027-01-04",
+      "title": "Mall Manager",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Welcome to Mall Manager, where you can build and manage your personalized mall. Choose your manager, design from scratch, and expand across unique worlds. A friendly indie management sim.",
+      "cover_image_id": "codl3w",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codl3w.jpg",
+      "source": "https://www.igdb.com/games/mall-manager",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 291255,
+      "igdb_release_date_ids": [
+        998244
+      ],
+      "igdb_updated_at": "2026-11-29T03:38:13+00:00",
+      "igdb_release_status": "Early Access"
     },
     {
       "uid": "040ad60cbde10eccd8ac24@game-release-calendar",
@@ -262252,6 +264129,31 @@
         975380
       ],
       "igdb_updated_at": "2026-10-08T20:10:38+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "3f4e1dfb3e55586a50fb47@game-release-calendar",
+      "date": "2027-01-13",
+      "title": "Guild Wars: Afterlife",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "DLC / add-on",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "In Guild Wars Afterlife, you are called to the isle of Xotecha, deep within the Mists, to join the Order of the Moonless Night. The Order watches over the Unformed, a jungle of shared dreams where memory is made manifest. It is here where they serve as shepherds for wayward spirits guiding them toward reconciliation with any unresolved tragedies and regret from their lives. Any spirit who lingers in their anguish…",
+      "cover_image_id": "codlsy",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codlsy.jpg",
+      "source": "https://www.igdb.com/games/guild-wars-afterlife",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 431850,
+      "igdb_release_date_ids": [
+        998066
+      ],
+      "igdb_updated_at": "2026-11-29T07:49:09+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -268665,8 +270567,8 @@
       "igdb_updated_at": "2026-04-06T23:32:05+00:00",
       "igdb_release_status": "Full Release",
       "summary": "Tower defense empowered by match 3 puzzle strategy. Level up and unlock potentially game-breaking upgrades. Design your own levels and share them.",
-      "cover_image_id": "cobj1a",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobj1a.jpg"
+      "cover_image_id": "codmqi",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codmqi.jpg"
     },
     {
       "uid": "33e4c130227189f3a76114@game-release-calendar",
@@ -269422,6 +271324,35 @@
         981479
       ],
       "igdb_updated_at": "2026-10-23T00:58:51+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "df25ea2689b7a9f36a11a9@game-release-calendar",
+      "date": "2027-05-13",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Switch 2"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Lurk in the shadows and hunt the shadows. The Eminence in Shadow comes to home consoles for the first time! Challenge the powerful opponents that stand in your way in this roguelite action game.",
+      "cover_image_id": "codl4l",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codl4l.jpg",
+      "source": "https://www.igdb.com/games/the-eminence-in-shadow-phantom-echoes",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "sequence": 0,
+      "igdb_game_id": 416122,
+      "igdb_release_date_ids": [
+        998024,
+        998025,
+        998026
+      ],
+      "igdb_updated_at": "2026-11-29T03:35:52+00:00",
       "igdb_release_status": "Full Release"
     },
     {
