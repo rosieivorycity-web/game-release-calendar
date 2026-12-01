@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 11058,
+    "event_count": 11069,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -207759,7 +207759,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-01",
-      "sequence": 3,
+      "sequence": 4,
       "igdb_game_id": 60272,
       "igdb_release_date_ids": [
         975857,
@@ -213049,6 +213049,31 @@
         987754
       ],
       "igdb_updated_at": "2026-11-07T13:45:41+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "dff591099470a18e80d0c7@game-release-calendar",
+      "date": "2026-11-07",
+      "title": "Touhou 01: The Highly Responsive to Prayers Reshrined",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A fan remake of the first Touhou game. This remake features new visuals, remixed music, new characters, and new modes. This version adds two local multiplayer modes: co-op and versus mode, though keep in mind it's mostly meant to be casual, so the characters aren't perfectly balanced or anything! There are also other differences from the original, so please keep that in mind when playing.",
+      "cover_image_id": "codcj2",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codcj2.jpg",
+      "source": "https://www.igdb.com/games/touhou-01-the-highly-responsive-to-prayers-reshrined",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 429082,
+      "igdb_release_date_ids": [
+        989893
+      ],
+      "igdb_updated_at": "2026-12-01T06:08:02+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -228315,6 +228340,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "8e4d38f1a54aba599a6100@game-release-calendar",
+      "date": "2026-11-13",
+      "title": "Knights & Squires",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Knights & Squires is a modern edition of a classic castle-siege board game first played well over a century ago. Two armies face each other across a board shaped by two castles. There are no dice, no cards and no hidden information. Both players see every piece, every turn, and the game goes to whoever sees further. When you lose, you'll know exactly which move it was. There are two roads to victory: reduce the…",
+      "cover_image_id": "codt0b",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt0b.jpg",
+      "source": "https://www.igdb.com/games/knights-and-squires",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432205,
+      "igdb_release_date_ids": [
+        999488
+      ],
+      "igdb_updated_at": "2026-12-01T07:31:28+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "443aae96b0d51601146c1d@game-release-calendar",
       "date": "2026-11-13",
       "title": "Knurlworm",
@@ -235791,6 +235841,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "c59a6eb44cd81ab29b612c@game-release-calendar",
+      "date": "2026-11-19",
+      "title": "Brazilian Drug Dealer Zero: I Stole the Golden Golly Jetpack From the Drug Lord and Now All the Thugs Wanna Kill Me",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Brazilian Drug Dealer 0 is a roguelike prequel to the Brazilian Drug Dealer series. Battle hordes of enemies, take on powerful bosses, earn XP, and unlock new abilities as you grow stronger with every run.",
+      "cover_image_id": "codt2a",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt2a.jpg",
+      "source": "https://www.igdb.com/games/brazilian-drug-dealer-zero-i-stole-the-golden-golly-jetpack-from-the-drug-lord-and-now-all-the-thugs-wanna-kill-me",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432233,
+      "igdb_release_date_ids": [
+        999473
+      ],
+      "igdb_updated_at": "2026-12-01T06:09:07+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "f3df3c2099d971a1461d30@game-release-calendar",
       "date": "2026-11-19",
       "title": "Cashgrab",
@@ -236502,8 +236577,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": null,
-      "cover_image_id": null,
-      "cover_url": null,
+      "cover_image_id": "codt3k",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt3k.jpg",
       "source": "https://www.igdb.com/games/hadal-line",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -251214,6 +251289,56 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "8983b5e5f9f2095db5e8ff@game-release-calendar",
+      "date": "2026-11-30",
+      "title": "Proper Football Boss",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Remember when football was proper? Let us take you back 40 years — to when naming two subs was still a luxury and the only seven-figure salaries were in Italian lira.",
+      "cover_image_id": "codt3o",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt3o.jpg",
+      "source": "https://www.igdb.com/games/proper-football-boss",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432204,
+      "igdb_release_date_ids": [
+        999409
+      ],
+      "igdb_updated_at": "2026-12-01T06:04:52+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "4f12cd2b80ec0984b42a6d@game-release-calendar",
+      "date": "2026-11-30",
+      "title": "Punch a Hole Into My Chest",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A menagerie of grief. A cornucopia of selfloss. Lacuna and Edna are witchy girlfriends living in metaphysical space. They've achieved everything and are unbound from all Earthly sufferings. Cue existential ennui. When the world is your oyster, how do you not stuff your face to death? Paraphilosophical kinetic VN about life as an artist, life beyond reason, life with the other, life with yourself.",
+      "cover_image_id": "codt1q",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt1q.jpg",
+      "source": "https://www.igdb.com/games/punch-a-hole-into-my-chest",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432224,
+      "igdb_release_date_ids": [
+        999455
+      ],
+      "igdb_updated_at": "2026-12-01T06:11:42+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "3fa788382bc739b60ca9e8@game-release-calendar",
       "date": "2026-11-30",
       "title": "Punch Through",
@@ -251536,6 +251661,31 @@
         995189
       ],
       "igdb_updated_at": "2026-11-21T16:20:10+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "777c08d62f74917d923ec5@game-release-calendar",
+      "date": "2026-11-30",
+      "title": "The Glass Perimeter",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "The Glass Perimeter is a short first-person psychological thriller about sensory overload and life behind glass. The player works a night shift as an inspector on the crest of a huge arch dam: catwalks over the abyss, a roaring spillway opposite, lamps blinking in the fog. The job is to watch the pressure terminals and bleed off the pressure before a valve blows. Sudden light and noise hit like an electric shock…",
+      "cover_image_id": "codt2x",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt2x.jpg",
+      "source": "https://www.igdb.com/games/the-glass-perimeter",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432248,
+      "igdb_release_date_ids": [
+        999503
+      ],
+      "igdb_updated_at": "2026-12-01T06:06:26+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -258734,8 +258884,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "Explore and mine in procedural caves. Master using struts to delve deeper and support the ceiling before it falls. Build automation chains to process ores. Then manipulate lava and trigger Dormancy to crystallise new ore where lava once flowed. Same world. New cave. New dangers. The world remembers.",
-      "cover_image_id": "cod2l1",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cod2l1.jpg",
+      "cover_image_id": "codt0e",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codt0e.jpg",
       "source": "https://www.igdb.com/games/mithril",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -260030,6 +260180,35 @@
       ],
       "igdb_updated_at": "2026-10-19T00:57:15+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "178df359e0b6ae51486994@game-release-calendar",
+      "date": "2026-12-09",
+      "title": "Warframe: Tau",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "release_type": "Major update",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": null,
+      "cover_image_id": null,
+      "cover_url": null,
+      "source": "https://www.igdb.com/games/warframe-tau--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432185,
+      "igdb_release_date_ids": [
+        999318,
+        999321,
+        999531
+      ],
+      "igdb_updated_at": "2026-12-01T06:08:40+00:00",
+      "igdb_release_status": null
     },
     {
       "uid": "66f4a32b60cc9ccc09f1db@game-release-calendar",
@@ -267302,6 +267481,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "d034660a25a8bd38ed7802@game-release-calendar",
+      "date": "2026-12-24",
+      "title": "Ooe",
+      "platforms": [
+        "Switch"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": null,
+      "cover_image_id": null,
+      "cover_url": null,
+      "source": "https://www.igdb.com/games/ooe--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 432235,
+      "igdb_release_date_ids": [
+        999487
+      ],
+      "igdb_updated_at": "2026-12-01T06:12:08+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "fea90e14c94433ac5243dc@game-release-calendar",
       "date": "2026-12-24",
       "title": "Rose Guns Days: Season 3",
@@ -269742,6 +269946,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "e06c863b985af68c2e5560@game-release-calendar",
+      "date": "2027-01-12",
+      "title": "Paper Shredder",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Paper Shredder is an incremental game where a sheet-after-sheet grind scales into mass document destruction. Shred, sweep, upgrade, and cut down tower-high piles of confidential records to uncover what’s buried beneath.",
+      "cover_image_id": "cocii4",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocii4.jpg",
+      "source": "https://www.igdb.com/games/paper-shredder",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 410126,
+      "igdb_release_date_ids": [
+        996100
+      ],
+      "igdb_updated_at": "2026-12-01T06:05:36+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "4d1b844dc54f5c2b7db817@game-release-calendar",
       "date": "2027-01-12",
       "title": "Pixel Quest: Guild",
@@ -271085,6 +271314,31 @@
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc35l.jpg"
     },
     {
+      "uid": "a8c6cca663050252c86bf7@game-release-calendar",
+      "date": "2027-01-21",
+      "title": "Forza Horizon 6: VIP Membership — PS5 release",
+      "platforms": [
+        "PS5"
+      ],
+      "release_type": "DLC / add-on",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Forza Horizon 6 VIP Membership is your permanent ticket to even more rewards at the Horizon Festival. Enjoy a 2x Credit boost to race rewards, 3 VIP-Exclusive Forza Edition cars, a weekly bonus Super Wheelspin, and special Vanity Items including the Crown Flair, Emote and Car Horn. You’ll also be handed the keys to the lavish Tokyo City House, a classic Japanese home in the suburbs that includes a Customizable…",
+      "cover_image_id": "coc2ln",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coc2ln.jpg",
+      "source": "https://www.igdb.com/games/forza-horizon-6-vip-membership",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 401831,
+      "igdb_release_date_ids": [
+        975364
+      ],
+      "igdb_updated_at": "2026-12-01T07:05:55+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "e3698d92efb98d1f67c300@game-release-calendar",
       "date": "2027-01-21",
       "title": "Hark the Ghoul",
@@ -272358,6 +272612,31 @@
       ],
       "igdb_updated_at": "2026-11-08T01:30:47+00:00",
       "igdb_release_status": null
+    },
+    {
+      "uid": "43836ae62f9f640de71978@game-release-calendar",
+      "date": "2027-01-29",
+      "title": "The Streamer's Alt Account Labyrinth",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A new collaboration by Acacia, the developers of Mahou Shoujo no Majo Saiban, and G-MODE. Explore dungeons and face a story of sickly sweetness, alt accounts, and a girl band with issues in The Streamer's Alt Account Labyrinth.",
+      "cover_image_id": "coawls",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coawls.jpg",
+      "source": "https://www.igdb.com/games/the-streamers-alt-account-labyrinth",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-01",
+      "sequence": 0,
+      "igdb_game_id": 379242,
+      "igdb_release_date_ids": [
+        997652
+      ],
+      "igdb_updated_at": "2026-12-01T06:33:52+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "b9e64655ac991fd1ef31ed@game-release-calendar",
