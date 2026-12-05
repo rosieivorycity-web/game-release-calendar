@@ -145533,7 +145533,7 @@ BEGIN:VEVENT
 UID:1927b65c5bc734b2e68e20@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
-SEQUENCE:11
+SEQUENCE:12
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🚀 RPG Shelterra the Skyworld — PS5 release
@@ -174158,6 +174158,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cf7037cd98013a629ca2f1@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:8
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:🎮 Santa's Shop Tidy Up
+DESCRIPTION:Platforms: PS5\nRelease type: Game\nPrice: TBA / not verified
+ \nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Ful
+ l Release\nNotes: Automatically added from IGDB. Release date is synchro
+ nized\; price is not.\nSource: https://www.igdb.com/games/santas-shop-ti
+ dy-up
+URL:https://www.igdb.com/games/santas-shop-tidy-up
+CATEGORIES:GAME RELEASE,PS5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1e0d00f7f99a0299897a59@game-release-calendar
 DTSTAMP:20261120T120000Z
 LAST-MODIFIED:20261120T120000Z
@@ -175436,6 +175454,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/one-night-after
 URL:https://www.igdb.com/games/one-night-after
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe90e688f1e5622805911@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:🎮 OpenKKND3D
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/openkknd3d
+URL:https://www.igdb.com/games/openkknd3d
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -182558,10 +182593,10 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cf7037cd98013a629ca2f1@game-release-calendar
+UID:cfa994c40678938744f156@game-release-calendar
 DTSTAMP:20261205T120000Z
 LAST-MODIFIED:20261205T120000Z
-SEQUENCE:4
+SEQUENCE:0
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:🚀 Santa's Shop Tidy Up — PC release
@@ -182697,6 +182732,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  order
 URL:https://www.igdb.com/games/supermarket-in-order
 CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e80de0ec799b7d532a4de9@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🧩 Suzerain Stories: The Neutral Lens
+DESCRIPTION:Platforms: PC\nRelease type: DLC / add-on\nPrice: TBA / not v
+ erified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release stat
+ us: Full Release\nNotes: Automatically added from IGDB. Release date is 
+ synchronized\; price is not.\nSource: https://www.igdb.com/games/suzerai
+ n-stories-the-neutral-lens
+URL:https://www.igdb.com/games/suzerain-stories-the-neutral-lens
+CATEGORIES:GAME RELEASE,PC,DLC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
