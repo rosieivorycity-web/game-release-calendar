@@ -39937,23 +39937,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:0ef28fdc02918cca785058@game-release-calendar
-DTSTAMP:20260812T120000Z
-LAST-MODIFIED:20260812T120000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260807
-SUMMARY:🎮 Sovereign Tower
-DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
- nStatus: Confirmed\nLast verified: 2026-08-12\nIGDB release status: Full
-  Release\nNotes: Automatically added from IGDB. Release date is synchron
- ized\; price is not.\nSource: https://www.igdb.com/games/sovereign-tower
-URL:https://www.igdb.com/games/sovereign-tower
-CATEGORIES:GAME RELEASE,PC
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:373476be976d2fb7815459@game-release-calendar
 DTSTAMP:20260812T120000Z
 LAST-MODIFIED:20260812T120000Z
@@ -64171,23 +64154,6 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/hell-apartment
 URL:https://www.igdb.com/games/hell-apartment
-CATEGORIES:GAME RELEASE,PC
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:5c62230abd8bddd3c99e1c@game-release-calendar
-DTSTAMP:20260828T120000Z
-LAST-MODIFIED:20260828T120000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-SUMMARY:🎮 House 2
-DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
- nStatus: Confirmed\nLast verified: 2026-08-28\nIGDB release status: Full
-  Release\nNotes: Automatically added from IGDB. Release date is synchron
- ized\; price is not.\nSource: https://www.igdb.com/games/house-2
-URL:https://www.igdb.com/games/house-2
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -118542,6 +118508,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b439882b0476c017d0b8c6@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:🎮 Pyramidion
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/pyramidion
+URL:https://www.igdb.com/games/pyramidion
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a001eed0a733dee9c28404@game-release-calendar
 DTSTAMP:20261022T120000Z
 LAST-MODIFIED:20261022T120000Z
@@ -119131,17 +119114,34 @@ BEGIN:VEVENT
 UID:60cdeff2dc06fd0cee4935@game-release-calendar
 DTSTAMP:20261023T120000Z
 LAST-MODIFIED:20261023T120000Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:🎮 Cotton Reboot! — PS5 / Switch 2 release
+DESCRIPTION:Platforms: PS5 • Switch 2\nRelease type: Game / remake\nPri
+ ce: TBA / not verified\nStatus: Confirmed\nLast verified: 2026-10-23\nIG
+ DB release status: Full Release\nNotes: Automatically added from IGDB. R
+ elease date is synchronized\; price is not.\nSource: https://www.igdb.co
+ m/games/cotton-reboot
+URL:https://www.igdb.com/games/cotton-reboot
+CATEGORIES:GAME RELEASE,PS5,SWITCH_2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f736e97557bce51ac174ae@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-SUMMARY:🎮 Cotton Reboot! — PS5 release
-DESCRIPTION:Platforms: PS5\nRelease type: Game / remake\nPrice: TBA / not
-  verified\nStatus: Confirmed\nLast verified: 2026-10-23\nIGDB release st
- atus: Full Release\nNotes: Automatically added from IGDB. Release date i
- s synchronized\; price is not.\nSource: https://www.igdb.com/games/cotto
- n-reboot
-URL:https://www.igdb.com/games/cotton-reboot
-CATEGORIES:GAME RELEASE,PS5
+SUMMARY:🎮 Cozy Packing
+DESCRIPTION:Platforms: Switch\nRelease type: Game\nPrice: TBA / not verif
+ ied\nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically 
+ added from IGDB. Release date is synchronized\; price is not.\nSource: h
+ ttps://www.igdb.com/games/cozy-packing
+URL:https://www.igdb.com/games/cozy-packing
+CATEGORIES:GAME RELEASE,SWITCH
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -120542,6 +120542,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5c62230abd8bddd3c99e1c@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:🚀 House 2 — PS5 release
+DESCRIPTION:Platforms: PS5\nRelease type: Platform release\nPrice: TBA / 
+ not verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release
+  status: Full Release\nNotes: Automatically added from IGDB. Release dat
+ e is synchronized\; price is not.\nSource: https://www.igdb.com/games/ho
+ use-2
+URL:https://www.igdb.com/games/house-2
+CATEGORIES:GAME RELEASE,PS5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a346b83c747e4294e5f95b@game-release-calendar
 DTSTAMP:20261020T120000Z
 LAST-MODIFIED:20261020T120000Z
@@ -121088,6 +121106,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3b148b5c5ae086bf94ff9e@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:🎮 Suspencil
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/suspencil
+URL:https://www.igdb.com/games/suspencil
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:9b4c0131c1379482ef534f@game-release-calendar
 DTSTAMP:20261019T120000Z
 LAST-MODIFIED:20261019T120000Z
@@ -121357,15 +121392,16 @@ BEGIN:VEVENT
 UID:53f8e0d579f14bea1474e7@game-release-calendar
 DTSTAMP:20261027T120000Z
 LAST-MODIFIED:20261027T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:🎮 Ad Nauseam
+SUMMARY:🎮 Ad Nauseam: The Wrong Side
 DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  nStatus: Confirmed\nLast verified: 2026-10-27\nIGDB release status: Full
   Release\nNotes: Automatically added from IGDB. Release date is synchron
- ized\; price is not.\nSource: https://www.igdb.com/games/ad-nauseam
-URL:https://www.igdb.com/games/ad-nauseam
+ ized\; price is not.\nSource: https://www.igdb.com/games/ad-nauseam-the-
+ wrong-side
+URL:https://www.igdb.com/games/ad-nauseam-the-wrong-side
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -121471,6 +121507,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  y Access\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/stampers
 URL:https://www.igdb.com/games/stampers
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0085162817f6984566a5b7@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🎮 Stories From the Factory 3: A Slow Turn
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/stories-from-th
+ e-factory-3-a-slow-turn
+URL:https://www.igdb.com/games/stories-from-the-factory-3-a-slow-turn
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -131965,6 +132019,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5f9dc96344d99b3b865bb2@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:🎮 New York Mysteries 6: The Undying
+DESCRIPTION:Platforms: PS5\nRelease type: Game\nPrice: TBA / not verified
+ \nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically add
+ ed from IGDB. Release date is synchronized\; price is not.\nSource: http
+ s://www.igdb.com/games/new-york-mysteries-6-the-undying
+URL:https://www.igdb.com/games/new-york-mysteries-6-the-undying
+CATEGORIES:GAME RELEASE,PS5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b65662e0d8dd8dbc83e69c@game-release-calendar
 DTSTAMP:20261023T120000Z
 LAST-MODIFIED:20261023T120000Z
@@ -133295,6 +133366,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/anvira-forge-de
  fense
 URL:https://www.igdb.com/games/anvira-forge-defense
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1e14587ce1c566417fe1e5@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:🎮 Anything Goes Derby
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/anything-goes-derby
+URL:https://www.igdb.com/games/anything-goes-derby
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -137215,6 +137303,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:61f7bd33119f6f6133d4cc@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🎮 Never Go to a Party at Midnight
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/never-go-to-a-p
+ arty-at-midnight
+URL:https://www.igdb.com/games/never-go-to-a-party-at-midnight
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b492be7eb085f4dc371b26@game-release-calendar
 DTSTAMP:20261106T120000Z
 LAST-MODIFIED:20261106T120000Z
@@ -138858,6 +138964,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/learn-to-rock
 URL:https://www.igdb.com/games/learn-to-rock
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:938eaa8c7113a0a34e5d3c@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:🎮 Legend of Defenders
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/legend-of-defen
+ ders
+URL:https://www.igdb.com/games/legend-of-defenders
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -141475,6 +141599,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3aad9dbaa02202ed6f2f66@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:🎮 ‌Tidy Up the Bookstore
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/tidy-up-the-boo
+ kstore
+URL:https://www.igdb.com/games/tidy-up-the-bookstore
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:51f1648aced1a89b281883@game-release-calendar
 DTSTAMP:20261013T120000Z
 LAST-MODIFIED:20261013T120000Z
@@ -141804,6 +141946,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/dialshift
 URL:https://www.igdb.com/games/dialshift
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1ce357bea437960a3d1386@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:🎮 DiscPods
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Beta
+ \nNotes: Automatically added from IGDB. Release date is synchronized\; p
+ rice is not.\nSource: https://www.igdb.com/games/discpods
+URL:https://www.igdb.com/games/discpods
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -145374,7 +145533,7 @@ BEGIN:VEVENT
 UID:1927b65c5bc734b2e68e20@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
-SEQUENCE:10
+SEQUENCE:11
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🚀 RPG Shelterra the Skyworld — PS5 release
@@ -148598,6 +148757,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/wonder-garden-d
  esktop-plants
 URL:https://www.igdb.com/games/wonder-garden-desktop-plants
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a2bb90c0428004366f8bef@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:🎮 WordHunt
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Alph
+ a\nNotes: Automatically added from IGDB. Release date is synchronized\; 
+ price is not.\nSource: https://www.igdb.com/games/wordhunt
+URL:https://www.igdb.com/games/wordhunt
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -156120,6 +156296,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:971a4b91cc7e79b9db8c69@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:🎮 Ultimate Classic Car Racing 2
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/ultimate-classic-car-racing-2
+URL:https://www.igdb.com/games/ultimate-classic-car-racing-2
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b8aa7be6aca4f5c23787f8@game-release-calendar
 DTSTAMP:20261108T120000Z
 LAST-MODIFIED:20261108T120000Z
@@ -157621,6 +157814,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2069e766043412795966a0@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:🎮 Little Mess: Tidy a Toyshop
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/little-mess-tid
+ y-a-toyshop
+URL:https://www.igdb.com/games/little-mess-tidy-a-toyshop
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:d03bcc641ec33fce483ad4@game-release-calendar
 DTSTAMP:20261116T120000Z
 LAST-MODIFIED:20261116T120000Z
@@ -157934,6 +158145,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/motorcycle-for-
  sale-simulator
 URL:https://www.igdb.com/games/motorcycle-for-sale-simulator
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b76025ae4a8a167313f1@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:🎮 Mythwake
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Beta
+ \nNotes: Automatically added from IGDB. Release date is synchronized\; p
+ rice is not.\nSource: https://www.igdb.com/games/mythwake
+URL:https://www.igdb.com/games/mythwake
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -161729,6 +161957,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:c2f0240d86adddbf97b679@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:🎮 Analog Aisle
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/analog-aisle
+URL:https://www.igdb.com/games/analog-aisle
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:daacb09f081ac8c25fd5c0@game-release-calendar
 DTSTAMP:20261118T120000Z
 LAST-MODIFIED:20261118T120000Z
@@ -162842,6 +163087,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5e2c77dfc9adef98b3a0c5@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:🎮 Touhou Chess
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/touhou-chess
+URL:https://www.igdb.com/games/touhou-chess
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:24c55757adb48514ad3579@game-release-calendar
 DTSTAMP:20260923T120000Z
 LAST-MODIFIED:20260923T120000Z
@@ -163698,6 +163960,23 @@ DESCRIPTION:Platforms: PS5\nRelease type: Add-on pack\nPrice: TBA / not v
  -too-many-clothes-pack
 URL:https://www.igdb.com/games/popucom-too-many-clothes-pack
 CATEGORIES:GAME RELEASE,PS5,DLC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ea5e72063242176ab4933e@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:🎮 Put It Back
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/put-it-back
+URL:https://www.igdb.com/games/put-it-back
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -168477,6 +168756,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:67610b2878ac6fee49066a@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🎮 Idol on Duty
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/idol-on-duty
+URL:https://www.igdb.com/games/idol-on-duty
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:649f3d99f980c400da8d05@game-release-calendar
 DTSTAMP:20261122T120000Z
 LAST-MODIFIED:20261122T120000Z
@@ -168718,6 +169014,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/auto-squad-rpg
 URL:https://www.igdb.com/games/auto-squad-rpg
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4406e4b9feaf2e3a368f1a@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🎮 Beyond the Masque of the Red Death
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/beyond-the-masq
+ ue-of-the-red-death
+URL:https://www.igdb.com/games/beyond-the-masque-of-the-red-death
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -173670,6 +173984,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e5ab99d216b50358e7c955@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:🎮 Paid Parking Simulator
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/paid-parking-si
+ mulator
+URL:https://www.igdb.com/games/paid-parking-simulator
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:15a43d7be1ee619d50a021@game-release-calendar
 DTSTAMP:20261121T120000Z
 LAST-MODIFIED:20261121T120000Z
@@ -175376,6 +175708,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:47a13140c5b002ee13de4d@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:🎮 Sort It Together
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Earl
+ y Access\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/sort-it-togethe
+ r
+URL:https://www.igdb.com/games/sort-it-together
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:9a7878c884930c954215aa@game-release-calendar
 DTSTAMP:20261022T120000Z
 LAST-MODIFIED:20261022T120000Z
@@ -175711,6 +176061,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3f8f4005e91dd80b5434de@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🎮 Kawaii Kaiju: Beam!
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/kawaii-kaiju-be
+ am
+URL:https://www.igdb.com/games/kawaii-kaiju-beam
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0ace969b300114b895084a@game-release-calendar
 DTSTAMP:20261103T120000Z
 LAST-MODIFIED:20261103T120000Z
@@ -175793,6 +176161,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/second-saga
 URL:https://www.igdb.com/games/second-saga
 CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:13e49f900b0cc8e0540e5f@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🧩 Sort It Together: The Cool Pack
+DESCRIPTION:Platforms: PC\nRelease type: Add-on pack\nPrice: TBA / not ve
+ rified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release statu
+ s: Full Release\nNotes: Automatically added from IGDB. Release date is s
+ ynchronized\; price is not.\nSource: https://www.igdb.com/games/sort-it-
+ together-the-cool-pack
+URL:https://www.igdb.com/games/sort-it-together-the-cool-pack
+CATEGORIES:GAME RELEASE,PC,DLC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -176142,6 +176528,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/big-bad-wool
 URL:https://www.igdb.com/games/big-bad-wool
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:66ae2b7c5dccafe00d582c@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:🎮 Carpet Combat
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/carpet-combat
+URL:https://www.igdb.com/games/carpet-combat
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -176611,6 +177014,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/narrow
 URL:https://www.igdb.com/games/narrow
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dd1b1fea5d56be41a4868c@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:🎮 Nothing to See Here
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Alph
+ a\nNotes: Automatically added from IGDB. Release date is synchronized\; 
+ price is not.\nSource: https://www.igdb.com/games/nothing-to-see-here
+URL:https://www.igdb.com/games/nothing-to-see-here
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -177241,6 +177661,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/a-game-about-sh
  redding-everything
 URL:https://www.igdb.com/games/a-game-about-shredding-everything
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:48a2672ab36f7a938e2d28@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:🎮 A Knight's Fury: The Vaults of Venom
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/a-knights-fury-
+ the-vaults-of-venom
+URL:https://www.igdb.com/games/a-knights-fury-the-vaults-of-venom
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -181872,6 +182310,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7e0204bf3b401f8c02e3f7@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🎮 Perfect Ninja Painter 4
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/perfect-ninja-painter-4
+URL:https://www.igdb.com/games/perfect-ninja-painter-4
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:50d84676666d7af6760911@game-release-calendar
 DTSTAMP:20261203T120000Z
 LAST-MODIFIED:20261203T120000Z
@@ -182098,6 +182553,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  y Access\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/san-bernardino
 URL:https://www.igdb.com/games/san-bernardino
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cf7037cd98013a629ca2f1@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🚀 Santa's Shop Tidy Up — PC release
+DESCRIPTION:Platforms: PC\nRelease type: Platform release\nPrice: TBA / n
+ ot verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release 
+ status: Full Release\nNotes: Automatically added from IGDB. Release date
+  is synchronized\; price is not.\nSource: https://www.igdb.com/games/san
+ tas-shop-tidy-up
+URL:https://www.igdb.com/games/santas-shop-tidy-up
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -182718,6 +183191,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:59c098a15ad88a7f510dad@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🎮 Arcadeous
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Earl
+ y Access\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/arcadeous
+URL:https://www.igdb.com/games/arcadeous
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:dca211afcbd2f4e48b716b@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
@@ -183295,6 +183785,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a6e14a519282e50d908714@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🎮 Mirabelki. Episode 1
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/mirabelki-episode-1
+URL:https://www.igdb.com/games/mirabelki-episode-1
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3729f66b84ad2e9a70f28f@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
@@ -183504,6 +184011,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/quasar--1
 URL:https://www.igdb.com/games/quasar--1
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ce741da928dbe0c134df@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🎮 Rogoz Fishing
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/rogoz-fishing
+URL:https://www.igdb.com/games/rogoz-fishing
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -183792,6 +184316,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6af9a3e927c904e21cf581@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:✨ Dressmaker: Wholesome Snack Update
+DESCRIPTION:Platforms: PC\nRelease type: Major update\nPrice: TBA / not v
+ erified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release stat
+ us: Full Release\nNotes: Automatically added from IGDB. Release date is 
+ synchronized\; price is not.\nSource: https://www.igdb.com/games/dressma
+ ker-wholesome-snack-update
+URL:https://www.igdb.com/games/dressmaker-wholesome-snack-update
+CATEGORIES:GAME RELEASE,PC,UPDATE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:4e0c289fe0b964108017db@game-release-calendar
 DTSTAMP:20261202T120000Z
 LAST-MODIFIED:20261202T120000Z
@@ -183931,6 +184473,41 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7635ce7f69e97841f57889@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🎮 The Regreening
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/the-regreening
+URL:https://www.igdb.com/games/the-regreening
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9fc47d2062c3c9d01ada2c@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🧩 Tiny Bookshop: Arts & Crafts
+DESCRIPTION:Platforms: PC • PS5 • Switch\nRelease type: DLC / add-on\
+ nPrice: TBA / not verified\nStatus: Confirmed\nLast verified: 2026-12-05
+ \nIGDB release status: Full Release\nNotes: Automatically added from IGD
+ B. Release date is synchronized\; price is not.\nSource: https://www.igd
+ b.com/games/tiny-bookshop-arts-and-crafts
+URL:https://www.igdb.com/games/tiny-bookshop-arts-and-crafts
+CATEGORIES:GAME RELEASE,PC,PS5,SWITCH,DLC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c8c4cc94563206db1ed48e@game-release-calendar
 DTSTAMP:20261112T120000Z
 LAST-MODIFIED:20261112T120000Z
@@ -183962,6 +184539,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/goblin-must-cle
  an
 URL:https://www.igdb.com/games/goblin-must-clean
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5cd548aee292e42fbc40f8@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🎮 One Million Cubes
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/one-million-cub
+ es
+URL:https://www.igdb.com/games/one-million-cubes
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -184714,23 +185309,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:7635ce7f69e97841f57889@game-release-calendar
-DTSTAMP:20261128T120000Z
-LAST-MODIFIED:20261128T120000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:🎮 The Regreening
-DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
- nStatus: Confirmed\nLast verified: 2026-11-28\nIGDB release status: Full
-  Release\nNotes: Automatically added from IGDB. Release date is synchron
- ized\; price is not.\nSource: https://www.igdb.com/games/the-regreening
-URL:https://www.igdb.com/games/the-regreening
-CATEGORIES:GAME RELEASE,PC
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:6783149dd25b3163180830@game-release-calendar
 DTSTAMP:20261026T120000Z
 LAST-MODIFIED:20261026T120000Z
@@ -184796,6 +185374,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/too-fun
 URL:https://www.igdb.com/games/too-fun
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6205ceeea2d3598196ed@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:🎮 Too Many Roaches
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/too-many-roache
+ s
+URL:https://www.igdb.com/games/too-many-roaches
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -187718,6 +188314,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7ff52eed9d09b3630e97cc@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🎮 Pumpdemonium
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Earl
+ y Access\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/pumpdemonium
+URL:https://www.igdb.com/games/pumpdemonium
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:4cfef0d5be5a4ebd8bb313@game-release-calendar
 DTSTAMP:20261010T120000Z
 LAST-MODIFIED:20261010T120000Z
@@ -187906,6 +188519,24 @@ DESCRIPTION:Platforms: PC • PS5 • Switch 2\nRelease type: Game\nPrice
  games/stage-tour
 URL:https://www.igdb.com/games/stage-tour
 CATEGORIES:GAME RELEASE,PC,PS5,SWITCH_2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:522e61787e4d06beed1382@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🎮 Star Archive: Tidying Up Is a Kind of Magic
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/star-archive-ti
+ dying-up-is-a-kind-of-magic
+URL:https://www.igdb.com/games/star-archive-tidying-up-is-a-kind-of-magic
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -188524,6 +189155,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:66ffaccaa390520f8b9cb0@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🎮 Lambda Neros R
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/lambda-neros-r
+URL:https://www.igdb.com/games/lambda-neros-r
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:50e56e7258769cf256f24d@game-release-calendar
 DTSTAMP:20261120T120000Z
 LAST-MODIFIED:20261120T120000Z
@@ -188806,6 +189454,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:c23569db21e7f9bf1ef322@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🎮 Pickle & Biscuit
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Earl
+ y Access\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/pickle-and-bisc
+ uit
+URL:https://www.igdb.com/games/pickle-and-biscuit
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:07f0e2d4e1a5444d9a4d6a@game-release-calendar
 DTSTAMP:20261115T120000Z
 LAST-MODIFIED:20261115T120000Z
@@ -189016,6 +189682,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:fddd16e0601564e19405a5@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🎮 Project Sena
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/project-sena
+URL:https://www.igdb.com/games/project-sena
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:f41224138b8cd419767b91@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
@@ -189185,6 +189868,23 @@ DESCRIPTION:Platforms: PS5 • Switch\nRelease type: Platform release\nPr
  om/games/dome-keeper
 URL:https://www.igdb.com/games/dome-keeper
 CATEGORIES:GAME RELEASE,PS5,SWITCH
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:66fb83967446b30619184f@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🎮 Dropnauts
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/dropnauts
+URL:https://www.igdb.com/games/dropnauts
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -189750,6 +190450,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f0ac6fed73c30e8c60b7e8@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:✨ Fangtopia: Winter Celebrations
+DESCRIPTION:Platforms: PC • PS5 • Switch 2\nRelease type: Major updat
+ e\nPrice: TBA / not verified\nStatus: Confirmed\nLast verified: 2026-12-
+ 05\nIGDB release status: Full Release\nNotes: Automatically added from I
+ GDB. Release date is synchronized\; price is not.\nSource: https://www.i
+ gdb.com/games/fangtopia-winter-celebrations
+URL:https://www.igdb.com/games/fangtopia-winter-celebrations
+CATEGORIES:GAME RELEASE,PC,PS5,SWITCH_2,UPDATE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0709e00d7cee5a83de5ffe@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
@@ -189991,6 +190709,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/rush-your-band
 URL:https://www.igdb.com/games/rush-your-band
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e9fc13db5c6cb15ac0118d@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🎮 Sandcastle
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/sandcastle--1
+URL:https://www.igdb.com/games/sandcastle--1
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -191308,6 +192043,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:88730ca8406e065e86c21e@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🎮 Space Cat Forever
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Earl
+ y Access\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/space-cat-forev
+ er
+URL:https://www.igdb.com/games/space-cat-forever
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3f231402ee56b0f76849f9@game-release-calendar
 DTSTAMP:20261125T120000Z
 LAST-MODIFIED:20261125T120000Z
@@ -191538,6 +192291,24 @@ DESCRIPTION:Platforms: Switch\nRelease type: Add-on pack\nPrice: TBA / no
 URL:https://www.igdb.com/games/beyblade-x-evobattle-digital-beybooster-vo
  l-dot-9
 CATEGORIES:GAME RELEASE,SWITCH,DLC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7a049c4ab8b0b38cf1dbd9@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎮 Hold the Line
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/hold-the-line--
+ 3
+URL:https://www.igdb.com/games/hold-the-line--3
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -193612,6 +194383,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:796f7d8c93ebe0d62b100b@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🎮 Online Obsession
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/online-obsessio
+ n
+URL:https://www.igdb.com/games/online-obsession
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:87503573f732b6dd020868@game-release-calendar
 DTSTAMP:20261107T120000Z
 LAST-MODIFIED:20261107T120000Z
@@ -194050,6 +194839,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:518567d6a57a82858b527f@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🎮 St. Mary's 1985
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/st-marys-1985
+URL:https://www.igdb.com/games/st-marys-1985
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1924c8e90785e76fe31aa7@game-release-calendar
 DTSTAMP:20261008T120000Z
 LAST-MODIFIED:20261008T120000Z
@@ -194203,6 +195009,42 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/guildlands
 URL:https://www.igdb.com/games/guildlands
 CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b56c7a4a9648120c975688@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🎮 Remnants of R'lyeh
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/remnants-of-rly
+ eh
+URL:https://www.igdb.com/games/remnants-of-rlyeh
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0ef28fdc02918cca785058@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🚀 Sovereign Tower — Switch release
+DESCRIPTION:Platforms: Switch\nRelease type: Platform release\nPrice: TBA
+  / not verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB rele
+ ase status: Full Release\nNotes: Automatically added from IGDB. Release 
+ date is synchronized\; price is not.\nSource: https://www.igdb.com/games
+ /sovereign-tower
+URL:https://www.igdb.com/games/sovereign-tower
+CATEGORIES:GAME RELEASE,SWITCH
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -194611,6 +195453,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a3dd1afec209efceb4648c@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🎮 Dragon Gold
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/dragon-gold
+URL:https://www.igdb.com/games/dragon-gold
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:598c7731a176f46df2738a@game-release-calendar
 DTSTAMP:20261111T120000Z
 LAST-MODIFIED:20261111T120000Z
@@ -194658,6 +195517,41 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/polyaris
 URL:https://www.igdb.com/games/polyaris
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:50a49b171e78be6726acaa@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🎮 Ragnarok Zero: Americas
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/ragnarok-zero-a
+ mericas--1
+URL:https://www.igdb.com/games/ragnarok-zero-americas--1
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:49d786a1dec1d205510de5@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🎮 Shutter Story
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/shutter-story
+URL:https://www.igdb.com/games/shutter-story
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -194833,6 +195727,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/rottenroots
 URL:https://www.igdb.com/games/rottenroots
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:caa445cedf7aff67aa4c5d@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🎮 Talaka
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/talaka
+URL:https://www.igdb.com/games/talaka
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -195245,6 +196156,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d67e44681106837afa9070@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🎮 Next Objective
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/next-objective
+URL:https://www.igdb.com/games/next-objective
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6340687e826751012e8cd4@game-release-calendar
 DTSTAMP:20261203T120000Z
 LAST-MODIFIED:20261203T120000Z
@@ -195436,6 +196364,23 @@ DESCRIPTION:Platforms: PC • PS5\nRelease type: Game\nPrice: TBA / not v
 URL:https://www.igdb.com/games/buy-the-game-i-have-a-gun-2-online-open-wo
  rld
 CATEGORIES:GAME RELEASE,PC,PS5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:784e636f71be5936cb3216@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🎮 Rehab Friday
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/rehab-friday--1
+URL:https://www.igdb.com/games/rehab-friday--1
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -195654,6 +196599,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5aa8ed6e113b69470bb216@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🎮 Ghost Village Girl: The Village in a Cage
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/ghost-village-g
+ irl-the-village-in-a-cage
+URL:https://www.igdb.com/games/ghost-village-girl-the-village-in-a-cage
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c4f4e99be7de00652fb86a@game-release-calendar
 DTSTAMP:20261113T120000Z
 LAST-MODIFIED:20261113T120000Z
@@ -195683,6 +196646,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/protect-the-pit
 URL:https://www.igdb.com/games/protect-the-pit
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f60ba609105feeb171cf73@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🎮 Sol Mates
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/sol-mates
+URL:https://www.igdb.com/games/sol-mates
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -195725,6 +196705,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:492f01e7667e980942f044@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🎮 Voivod: The Nuclear Warrior
+DESCRIPTION:Platforms: PC • PS5 • Switch\nRelease type: Game\nPrice: 
+ TBA / not verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB r
+ elease status: Full Release\nNotes: Automatically added from IGDB. Relea
+ se date is synchronized\; price is not.\nSource: https://www.igdb.com/ga
+ mes/voivod-the-nuclear-warrior
+URL:https://www.igdb.com/games/voivod-the-nuclear-warrior
+CATEGORIES:GAME RELEASE,PC,PS5,SWITCH
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b61e71571dbfb90f8634e5@game-release-calendar
 DTSTAMP:20261125T120000Z
 LAST-MODIFIED:20261125T120000Z
@@ -195756,6 +196754,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/dont-stop-the-p
  op
 URL:https://www.igdb.com/games/dont-stop-the-pop
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:49af4dc9f9e4b76296494e@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎮 Doukyuusei 2: Winter Heat
+DESCRIPTION:Platforms: PC\nRelease type: Game / remake\nPrice: TBA / not 
+ verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release sta
+ tus: Full Release\nNotes: Automatically added from IGDB. Release date is
+  synchronized\; price is not.\nSource: https://www.igdb.com/games/doukyu
+ usei-2-winter-heat
+URL:https://www.igdb.com/games/doukyuusei-2-winter-heat
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -195861,6 +196877,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/cleaner-company
 URL:https://www.igdb.com/games/cleaner-company
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:43ee8697042df821a82fab@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Come To My Party!
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nNotes: Automatically adde
+ d from IGDB. Release date is synchronized\; price is not.\nSource: https
+ ://www.igdb.com/games/come-to-my-party
+URL:https://www.igdb.com/games/come-to-my-party
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -196021,6 +197054,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/overcharge
 URL:https://www.igdb.com/games/overcharge
 CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:03ecd77a61907fbbd6d06a@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Seasons of Books and Keys
+DESCRIPTION:Platforms: PC • Switch\nRelease type: Game\nPrice: TBA / no
+ t verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release s
+ tatus: Full Release\nNotes: Automatically added from IGDB. Release date 
+ is synchronized\; price is not.\nSource: https://www.igdb.com/games/seas
+ ons-of-books-and-keys
+URL:https://www.igdb.com/games/seasons-of-books-and-keys
+CATEGORIES:GAME RELEASE,PC,SWITCH
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -196781,6 +197832,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7f4b5a4d768a72c635a7cc@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🎮 Little Sheep Valley
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Earl
+ y Access\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/little-sheep-va
+ lley
+URL:https://www.igdb.com/games/little-sheep-valley
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6d4f1cf3a1e45d719b566d@game-release-calendar
 DTSTAMP:20260903T120000Z
 LAST-MODIFIED:20260903T120000Z
@@ -197096,6 +198165,24 @@ DESCRIPTION:Platforms: PC • PS5 • Switch 2\nRelease type: Game\nPrice
  ews/articles/preorders-are-open
 URL:https://www.playtombraider.com/en-us/news/articles/preorders-are-open
 CATEGORIES:GAME RELEASE,PC,PS5,SWITCH_2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:934ee4d9bb8ee33d3d75c0@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🎮 Inherited Shadows
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/inherited-shado
+ ws
+URL:https://www.igdb.com/games/inherited-shadows
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -197646,6 +198733,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:26c6167b6ccc84e15df718@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:🎮 Hexstead
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/hexstead
+URL:https://www.igdb.com/games/hexstead
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:fe73b744a550525d9d2e92@game-release-calendar
 DTSTAMP:20261204T120000Z
 LAST-MODIFIED:20261204T120000Z
@@ -197710,23 +198814,6 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  y Access\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/catch-me-wooo
 URL:https://www.igdb.com/games/catch-me-wooo
-CATEGORIES:GAME RELEASE,PC
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1ce357bea437960a3d1386@game-release-calendar
-DTSTAMP:20261125T120000Z
-LAST-MODIFIED:20261125T120000Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
-SUMMARY:🎮 DiscPods
-DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
- nStatus: Confirmed\nLast verified: 2026-11-25\nIGDB release status: Full
-  Release\nNotes: Automatically added from IGDB. Release date is synchron
- ized\; price is not.\nSource: https://www.igdb.com/games/discpods
-URL:https://www.igdb.com/games/discpods
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -197850,6 +198937,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/setpoint-volley
  ball
 URL:https://www.igdb.com/games/setpoint-volleyball
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c816e2c8f94abc2334ddb0@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎮 The Granny Detective Society
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/the-granny-dete
+ ctive-society
+URL:https://www.igdb.com/games/the-granny-detective-society
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -199113,6 +200218,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ac28231f77d33f0f2115b5@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🎮 Hanagane Kanade Gram: Chapter 5 - EX
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/hanagane-kanade
+ -gram-chapter-5-ex
+URL:https://www.igdb.com/games/hanagane-kanade-gram-chapter-5-ex
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:25e706b2b520f553ce9580@game-release-calendar
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -199193,6 +200316,23 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
   Release\nNotes: Automatically added from IGDB. Release date is synchron
  ized\; price is not.\nSource: https://www.igdb.com/games/goblin-kaboom
 URL:https://www.igdb.com/games/goblin-kaboom
+CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:30f11a6afebd3b169a8f91@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎮 Hopfall
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/hopfall
+URL:https://www.igdb.com/games/hopfall
 CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -199710,6 +200850,24 @@ DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
  ized\; price is not.\nSource: https://www.igdb.com/games/stronghold-4--1
 URL:https://www.igdb.com/games/stronghold-4--1
 CATEGORIES:GAME RELEASE,PC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:52e7de4eab62cfb3097023@game-release-calendar
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:🎮 Kitaria Fables 2
+DESCRIPTION:Platforms: PC • PS5 • Switch 2\nRelease type: Game\nPrice
+ : TBA / not verified\nStatus: Confirmed\nLast verified: 2026-12-05\nIGDB
+  release status: Full Release\nNotes: Automatically added from IGDB. Rel
+ ease date is synchronized\; price is not.\nSource: https://www.igdb.com/
+ games/kitaria-fables-2
+URL:https://www.igdb.com/games/kitaria-fables-2
+CATEGORIES:GAME RELEASE,PC,PS5,SWITCH_2
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
