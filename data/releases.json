@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 11951,
+    "event_count": 11955,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -208235,7 +208235,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-01",
-      "sequence": 21,
+      "sequence": 22,
       "igdb_game_id": 60272,
       "igdb_release_date_ids": [
         975857,
@@ -226848,6 +226848,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "866ca830f92ae5539a38df@game-release-calendar",
+      "date": "2026-11-12",
+      "title": "Parasocial — Switch 2 release",
+      "platforms": [
+        "Switch 2"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Parasocial is a Japanese horror game about a live streamer.",
+      "cover_image_id": "co6zmp",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/co6zmp.jpg",
+      "source": "https://www.igdb.com/games/parasocial",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-11",
+      "sequence": 6,
+      "igdb_game_id": 240585,
+      "igdb_release_date_ids": [
+        1007885
+      ],
+      "igdb_updated_at": "2026-12-10T19:29:38+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "96b57e2de3f701b419c8ed@game-release-calendar",
       "date": "2026-11-12",
       "title": "Paystreak",
@@ -239028,7 +239053,7 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "866ca830f92ae5539a38df@game-release-calendar",
+      "uid": "dc00ff45b632fb1d136848@game-release-calendar",
       "date": "2026-11-19",
       "title": "Parasocial — Switch release",
       "platforms": [
@@ -239044,7 +239069,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-11",
-      "sequence": 3,
+      "sequence": 0,
       "igdb_game_id": 240585,
       "igdb_release_date_ids": [
         1007886
@@ -246312,6 +246337,31 @@
         1004751
       ],
       "igdb_updated_at": "2026-12-06T14:20:23+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "404261ef145bf96a7969d5@game-release-calendar",
+      "date": "2026-11-24",
+      "title": "Persaki Cabin",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Persaki Cabin VR is a Survival Horror Game where you are inside of a Gloomy Cabin in the middle of the woods and there are Monsters that want your blood probably. Survive from 12AM to 9AM to win",
+      "cover_image_id": "codg8c",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codg8c.jpg",
+      "source": "https://www.igdb.com/games/persaki-cabin",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-11",
+      "sequence": 0,
+      "igdb_game_id": 431352,
+      "igdb_release_date_ids": [
+        996335
+      ],
+      "igdb_updated_at": "2026-12-11T08:22:45+00:00",
       "igdb_release_status": "Full Release"
     },
     {
@@ -274918,6 +274968,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "ae4fc49ca13a3767f085df@game-release-calendar",
+      "date": "2026-12-09",
+      "title": "Arcade Archives 2: Space Chaser",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "\"SPACE CHASER\" is an action game released by TAITO in 1979. Control your spaceship to erase all the dots in the map while avoiding incoming missiles. Whether you use the terrain in the center to dodge them or spend fuel to accelerate away, shaking off the missiles offers a special kind of thrill. “Arcade Archives 2” adds a new “TIME ATTACK MODE” to the lineup of “ORIGINAL MODE,” “HI SCORE MODE,” and “CARAVAN MODE”…",
+      "cover_image_id": "codwz5",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codwz5.jpg",
+      "source": "https://www.igdb.com/games/arcade-archives-2-space-chaser",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-11",
+      "sequence": 6,
+      "igdb_game_id": 434191,
+      "igdb_release_date_ids": [
+        1007570
+      ],
+      "igdb_updated_at": "2026-12-10T10:16:08+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "03a7f391d5e7f308037c72@game-release-calendar",
       "date": "2026-12-09",
       "title": "Asana",
@@ -276507,7 +276582,7 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "ae4fc49ca13a3767f085df@game-release-calendar",
+      "uid": "2b98153946142d62579eb4@game-release-calendar",
       "date": "2026-12-10",
       "title": "Arcade Archives 2: Space Chaser — PS5 / Switch 2 release",
       "platforms": [
@@ -276524,7 +276599,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-11",
-      "sequence": 3,
+      "sequence": 0,
       "igdb_game_id": 434191,
       "igdb_release_date_ids": [
         1007572,
@@ -295753,6 +295828,31 @@
       "igdb_release_status": "Early Access"
     },
     {
+      "uid": "d9cc9978749bfc67a04e85@game-release-calendar",
+      "date": "2027-03-03",
+      "title": "Clutch",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Clutch is a cinematic, open-world, action-driving game from the team at Maverick Games - lead by former Forza Horizon Creative Director, Mike Brown, and other senior leads on the franchise.",
+      "cover_image_id": "cocrqa",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cocrqa.jpg",
+      "source": "https://www.igdb.com/games/clutch--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-11",
+      "sequence": 4,
+      "igdb_game_id": 403990,
+      "igdb_release_date_ids": [
+        1008359
+      ],
+      "igdb_updated_at": "2026-12-11T01:20:22+00:00",
+      "igdb_release_status": "Advanced Access"
+    },
+    {
       "uid": "fee0582bf2f99a72f20590@game-release-calendar",
       "date": "2027-03-03",
       "title": "SetPoint Volleyball",
@@ -296634,7 +296734,7 @@
       "igdb_release_status": null
     },
     {
-      "uid": "d9cc9978749bfc67a04e85@game-release-calendar",
+      "uid": "2dce111968da0ac7c0aa6d@game-release-calendar",
       "date": "2027-03-08",
       "title": "Clutch",
       "platforms": [
@@ -296650,7 +296750,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-11",
-      "sequence": 2,
+      "sequence": 0,
       "igdb_game_id": 403990,
       "igdb_release_date_ids": [
         1008350
@@ -299222,7 +299322,7 @@
       "release_type": "Game",
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
-      "summary": "As Superman tightens his grip on the world, Batman rallies heroes and villains alike in a last ditch effort to have his former ally redeem himself and stand their ground against the Regime.",
+      "summary": "Injustice 3 is the cinematic climax to NetherRealm Studios’ critically acclaimed fighting game franchise starring iconic DC characters. Still haunted by the loss of Lois Lane and the destruction of Metropolis, Superman seeks to eliminate all threats to peace through absolute control. His former ally and friend, Batman, rallies a fractured resistance determined to restore freedom to a world living under the shadow…",
       "cover_image_id": "codxde",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codxde.jpg",
       "source": "https://www.igdb.com/games/injustice-3",
