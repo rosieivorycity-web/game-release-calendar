@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 12079,
+    "event_count": 12081,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -208312,7 +208312,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-01",
-      "sequence": 27,
+      "sequence": 28,
       "igdb_game_id": 60272,
       "igdb_release_date_ids": [
         975857,
@@ -265279,8 +265279,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "A satisfying active plinko incremental where you drop and bounce fantastic creatures (tiny humans for starters) to clear pegs and earn a trillion $! Wacky balls, massive tech tree, total physics-based chaos, and a very chatty goblin shop owner.",
-      "cover_image_id": null,
-      "cover_url": null,
+      "cover_image_id": "cody39",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cody39.jpg",
       "source": "https://www.igdb.com/games/plink-lab",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -277026,6 +277026,33 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "6a6f526cd99647fad72afa@game-release-calendar",
+      "date": "2026-12-09",
+      "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "release_type": "DLC / add-on",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Experience one of Voyager's most memorable stories in the Year of Hell DLC, a standalone mini-campaign that puts Voyager to the ultimate survival test. Hunted by the fanatical Captain Annorax, one question arises: How do you fight an enemy who can erase you from history?",
+      "cover_image_id": "cody0l",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cody0l.jpg",
+      "source": "https://www.igdb.com/games/star-trek-voyager-across-the-unknown-year-of-hell-dlc",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-14",
+      "sequence": 6,
+      "igdb_game_id": 434943,
+      "igdb_release_date_ids": [
+        1009617,
+        1009620
+      ],
+      "igdb_updated_at": "2026-12-13T21:33:01+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "3d832daed04539ba6e6b1f@game-release-calendar",
       "date": "2026-12-09",
       "title": "Sugar Lies",
@@ -288577,7 +288604,7 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "6a6f526cd99647fad72afa@game-release-calendar",
+      "uid": "71a80c68a86e5818f685ee@game-release-calendar",
       "date": "2026-12-28",
       "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC — Switch 2 release",
       "platforms": [
@@ -288593,7 +288620,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-14",
-      "sequence": 3,
+      "sequence": 0,
       "igdb_game_id": 434943,
       "igdb_release_date_ids": [
         1009621
@@ -297327,6 +297354,31 @@
         961356
       ],
       "igdb_updated_at": "2026-09-08T14:31:18+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "b5b8620b0157ced31e03cf@game-release-calendar",
+      "date": "2027-02-11",
+      "title": "ATV Proving Grounds",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "It's not just about speed. It's about control! Master challenging ATV courses, conquer obstacles, and race against the clock to beat personal records and climb the global leaderboards. Prove yourself in Time Trials or explore open landscapes in Free Roam, all solo or online with friends!",
+      "cover_image_id": "cody3f",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cody3f.jpg",
+      "source": "https://www.igdb.com/games/atv-proving-grounds",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-14",
+      "sequence": 0,
+      "igdb_game_id": 434992,
+      "igdb_release_date_ids": [
+        1009707
+      ],
+      "igdb_updated_at": "2026-12-14T06:39:46+00:00",
       "igdb_release_status": "Full Release"
     },
     {

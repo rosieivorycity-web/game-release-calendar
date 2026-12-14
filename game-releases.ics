@@ -145465,7 +145465,7 @@ BEGIN:VEVENT
 UID:1927b65c5bc734b2e68e20@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
-SEQUENCE:27
+SEQUENCE:28
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🚀 RPG Shelterra the Skyworld — PS5 release
@@ -193429,6 +193429,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6a6f526cd99647fad72afa@game-release-calendar
+DTSTAMP:20261214T120000Z
+LAST-MODIFIED:20261214T120000Z
+SEQUENCE:6
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🧩 Star Trek: Voyager - Across the Unknown - Year of Hell DLC
+DESCRIPTION:Platforms: PC • PS5\nRelease type: DLC / add-on\nPrice: TBA
+  / not verified\nStatus: Confirmed\nLast verified: 2026-12-14\nIGDB rele
+ ase status: Full Release\nNotes: Automatically added from IGDB. Release 
+ date is synchronized\; price is not.\nSource: https://www.igdb.com/games
+ /star-trek-voyager-across-the-unknown-year-of-hell-dlc
+URL:https://www.igdb.com/games/star-trek-voyager-across-the-unknown-year-
+ of-hell-dlc
+CATEGORIES:GAME RELEASE,PC,PS5,DLC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3d832daed04539ba6e6b1f@game-release-calendar
 DTSTAMP:20261128T120000Z
 LAST-MODIFIED:20261128T120000Z
@@ -201473,10 +201492,10 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6a6f526cd99647fad72afa@game-release-calendar
+UID:71a80c68a86e5818f685ee@game-release-calendar
 DTSTAMP:20261214T120000Z
 LAST-MODIFIED:20261214T120000Z
-SEQUENCE:3
+SEQUENCE:0
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🧩 Star Trek: Voyager - Across the Unknown - Year of Hell DLC 
@@ -207525,6 +207544,24 @@ DESCRIPTION:Platforms: PC • PS5 • Switch • Switch 2\nRelease type:
   https://www.igdb.com/games/astonishia-story--1
 URL:https://www.igdb.com/games/astonishia-story--1
 CATEGORIES:GAME RELEASE,PC,PS5,SWITCH,SWITCH_2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b5b8620b0157ced31e03cf@game-release-calendar
+DTSTAMP:20261214T120000Z
+LAST-MODIFIED:20261214T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🎮 ATV Proving Grounds
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-14\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/atv-proving-gro
+ unds
+URL:https://www.igdb.com/games/atv-proving-grounds
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
