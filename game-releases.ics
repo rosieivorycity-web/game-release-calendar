@@ -145447,7 +145447,7 @@ BEGIN:VEVENT
 UID:1927b65c5bc734b2e68e20@game-release-calendar
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z
-SEQUENCE:31
+SEQUENCE:32
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🚀 RPG Shelterra the Skyworld — PS5 release
@@ -205318,6 +205318,24 @@ DESCRIPTION:Platforms: PC\nRelease type: DLC / add-on\nPrice: TBA / not v
  ars-afterlife
 URL:https://www.igdb.com/games/guild-wars-afterlife
 CATEGORIES:GAME RELEASE,PC,DLC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cace39d85ea54d83a26d84@game-release-calendar
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎮 Thugs in Fantasy
+DESCRIPTION:Platforms: PC\nRelease type: Game\nPrice: TBA / not verified\
+ nStatus: Confirmed\nLast verified: 2026-12-16\nIGDB release status: Full
+  Release\nNotes: Automatically added from IGDB. Release date is synchron
+ ized\; price is not.\nSource: https://www.igdb.com/games/thugs-in-fantas
+ y
+URL:https://www.igdb.com/games/thugs-in-fantasy
+CATEGORIES:GAME RELEASE,PC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

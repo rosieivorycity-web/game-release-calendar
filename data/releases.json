@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 12210,
+    "event_count": 12211,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -208288,7 +208288,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-01",
-      "sequence": 31,
+      "sequence": 32,
       "igdb_game_id": 60272,
       "igdb_release_date_ids": [
         975857,
@@ -294030,6 +294030,31 @@
         998066
       ],
       "igdb_updated_at": "2026-11-29T07:49:09+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "cace39d85ea54d83a26d84@game-release-calendar",
+      "date": "2027-01-13",
+      "title": "Thugs in Fantasy",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Thugs in Fantasy is a physics-based first-person action-adventure game focused on unarmed combat and environmental destruction. Players punch, grab, and throw monsters, using enemies as weapons against one another. Captured monsters can also be used to unleash their own ranged attacks. Throughout the adventure, players upgrade their combat abilities, discover powerful gloves, and fight alongside a shapeshifting…",
+      "cover_image_id": "codyzy",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codyzy.jpg",
+      "source": "https://www.igdb.com/games/thugs-in-fantasy",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-16",
+      "sequence": 0,
+      "igdb_game_id": 435961,
+      "igdb_release_date_ids": [
+        1010954
+      ],
+      "igdb_updated_at": "2026-12-16T07:31:34+00:00",
       "igdb_release_status": "Full Release"
     },
     {
