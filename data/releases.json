@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 12266,
+    "event_count": 12268,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -208213,7 +208213,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-01",
-      "sequence": 33,
+      "sequence": 34,
       "igdb_game_id": 60272,
       "igdb_release_date_ids": [
         975857,
@@ -287243,6 +287243,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "3b8192c4c712d941157e61@game-release-calendar",
+      "date": "2026-12-16",
+      "title": "Arcade Archives 2: Radical Radial",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "\"RADICAL RADIAL\" is an action shooting game released by Nichibutsu in 1983. Control a tire-shaped vehicle and head for the goal. Speed through dangerous courses filled with aliens and enemy vehicles, accelerating, decelerating, shooting, and jumping to get through. The “Arcade Archives” series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as…",
+      "cover_image_id": "codz4q",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codz4q.jpg",
+      "source": "https://www.igdb.com/games/arcade-archives-2-radical-radial",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-16",
+      "sequence": 6,
+      "igdb_game_id": 436069,
+      "igdb_release_date_ids": [
+        1011219
+      ],
+      "igdb_updated_at": "2026-12-16T17:57:47+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "d8473af7a47d5aad38a6cc@game-release-calendar",
       "date": "2026-12-16",
       "title": "Awakeness",
@@ -288097,7 +288122,7 @@
       "igdb_release_status": "Early Access"
     },
     {
-      "uid": "3b8192c4c712d941157e61@game-release-calendar",
+      "uid": "f80447c8a30ee452d518ca@game-release-calendar",
       "date": "2026-12-17",
       "title": "Arcade Archives 2: Radical Radial — PS5 / Switch 2 release",
       "platforms": [
@@ -288114,7 +288139,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-16",
-      "sequence": 3,
+      "sequence": 0,
       "igdb_game_id": 436069,
       "igdb_release_date_ids": [
         1011220,
@@ -307083,6 +307108,37 @@
       ],
       "igdb_updated_at": "2026-12-11T12:52:54+00:00",
       "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "e7956e2934be3cff30ed7b@game-release-calendar",
+      "date": "2027-04-23",
+      "title": "Mega Man: Dual Override",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Switch",
+        "Switch 2"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Mega Man returns in 2027 with a brand-new entry in the classic action platforming series! Override challenges and blast down legions of robots while springboarding across a new array of futuristic frontiers!",
+      "cover_image_id": "cobksp",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/cobksp.jpg",
+      "source": "https://www.igdb.com/games/mega-man-dual-override",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-16",
+      "sequence": 0,
+      "igdb_game_id": 381249,
+      "igdb_release_date_ids": [
+        1011317,
+        1011318,
+        1011319,
+        1011321
+      ],
+      "igdb_updated_at": "2026-12-16T23:03:36+00:00",
+      "igdb_release_status": null
     },
     {
       "uid": "62b4f13f9067f90c0656a4@game-release-calendar",
