@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 12544,
+    "event_count": 12545,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -208086,7 +208086,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-01",
-      "sequence": 39,
+      "sequence": 40,
       "igdb_game_id": 60272,
       "igdb_release_date_ids": [
         975857,
@@ -280349,8 +280349,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "A free co-op horror game for 1-4 players about exploring an endless motel, running from scary things, and collecting room service trays.",
-      "cover_image_id": "codf3o",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codf3o.jpg",
+      "cover_image_id": "coe00w",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coe00w.jpg",
       "source": "https://www.igdb.com/games/sweeties-motel",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -292248,6 +292248,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "81727cc9c095b97f6ab23b@game-release-calendar",
+      "date": "2026-12-16",
+      "title": "Ikki",
+      "platforms": [
+        "PS5"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "A peasant uprising… all by yourself!? Originally released in 1985, the hilariously chaotic action game Ikki, playable by up to two players simultaneously, is back! Gonbe, a young villager, can no longer endure the crushing taxes imposed upon his village and finally rises up in rebellion.",
+      "cover_image_id": "codul5",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/codul5.jpg",
+      "source": "https://www.igdb.com/games/ikki--1",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-19",
+      "sequence": 6,
+      "igdb_game_id": 432907,
+      "igdb_release_date_ids": [
+        1012500
+      ],
+      "igdb_updated_at": "2026-12-19T11:03:27+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "7f4978781e303900c3a633@game-release-calendar",
       "date": "2026-12-16",
       "title": "Iron Outpost — PC release",
@@ -293383,7 +293408,7 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "81727cc9c095b97f6ab23b@game-release-calendar",
+      "uid": "cf007b2be44fed9b5abc8f@game-release-calendar",
       "date": "2026-12-17",
       "title": "Ikki — PC release",
       "platforms": [
@@ -293399,7 +293424,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-19",
-      "sequence": 3,
+      "sequence": 0,
       "igdb_game_id": 432907,
       "igdb_release_date_ids": [
         1012499
