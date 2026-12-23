@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 13317,
+    "event_count": 13319,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -288263,8 +288263,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "A physics-based tank-building battle game in which players assemble custom tanks from hundreds of parts, fit weapons and test their creations against computer-controlled opponents or other players online.",
-      "cover_image_id": null,
-      "cover_url": null,
+      "cover_image_id": "coe1kn",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coe1kn.jpg",
       "source": "https://www.igdb.com/games/super-tank-rumble-unlimited",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -288272,10 +288272,10 @@
       "sequence": 0,
       "igdb_game_id": 437857,
       "igdb_release_date_ids": [
-        1014858
+        1015641
       ],
-      "igdb_updated_at": "2026-12-22T14:15:10+00:00",
-      "igdb_release_status": null
+      "igdb_updated_at": "2026-12-23T22:08:56+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "d42ef17d52791c265176f3@game-release-calendar",
@@ -297930,8 +297930,8 @@
       "price": "TBA / not verified",
       "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
       "summary": "A strategic base-defence game where players defend a mothership against waves of hostile forces, build defences, manage resources and upgrade their arsenal. It can be played alone or with a friend in local split-screen co-op, including through Steam Remote Play Together.",
-      "cover_image_id": null,
-      "cover_url": null,
+      "cover_image_id": "coe1k9",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coe1k9.jpg",
       "source": "https://www.igdb.com/games/mothership-the-last-stand",
       "source_kind": "igdb",
       "status": "confirmed",
@@ -314022,6 +314022,31 @@
       "igdb_release_status": "Full Release"
     },
     {
+      "uid": "623cd23f42a88e4672908f@game-release-calendar",
+      "date": "2026-12-23",
+      "title": "Arcade Archives 2: Guzzler",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Platform release",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Guzzler is an action game released by Tehkan (Koei Tecmo Games) in 1983. Control Guzzler the merry firefighter and put out raging fires. Since the fires constantly spawn enemies, quick decisions and action are the key to victory! The “Arcade Archives” series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings…",
+      "cover_image_id": "coe1i6",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coe1i6.jpg",
+      "source": "https://www.igdb.com/games/arcade-archives-2-guzzler",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-23",
+      "sequence": 6,
+      "igdb_game_id": 438146,
+      "igdb_release_date_ids": [
+        1015545
+      ],
+      "igdb_updated_at": "2026-12-23T18:14:41+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
       "uid": "8d0679f4e2391a9b9a0ccf@game-release-calendar",
       "date": "2026-12-23",
       "title": "Bergbau",
@@ -314449,7 +314474,7 @@
       "igdb_release_status": "Full Release"
     },
     {
-      "uid": "623cd23f42a88e4672908f@game-release-calendar",
+      "uid": "b88aeb0d386aaffda6a9e6@game-release-calendar",
       "date": "2026-12-24",
       "title": "Arcade Archives 2: Guzzler — PS5 / Switch 2 release",
       "platforms": [
@@ -314466,7 +314491,7 @@
       "source_kind": "igdb",
       "status": "confirmed",
       "last_verified": "2026-12-23",
-      "sequence": 3,
+      "sequence": 0,
       "igdb_game_id": 438146,
       "igdb_release_date_ids": [
         1015546,
@@ -319113,6 +319138,31 @@
         975380
       ],
       "igdb_updated_at": "2026-10-08T20:10:38+00:00",
+      "igdb_release_status": "Full Release"
+    },
+    {
+      "uid": "8ae680fad895cfd70dcc46@game-release-calendar",
+      "date": "2027-01-12",
+      "title": "The Vile Dungeon of Cairnmoor",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "Turn-based action-RPG roguelite. Fight through a dungeon under a small town, loot gear with random affixes, uniques and sets, and mix skills from eight trees into your own build. Pick new traits as you go deeper, and spend your gold on the town so the next life goes further.",
+      "cover_image_id": "coe1kd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coe1kd.jpg",
+      "source": "https://www.igdb.com/games/the-vile-dungeon-of-cairnmoor",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-23",
+      "sequence": 0,
+      "igdb_game_id": 438172,
+      "igdb_release_date_ids": [
+        1015626
+      ],
+      "igdb_updated_at": "2026-12-23T20:59:36+00:00",
       "igdb_release_status": "Full Release"
     },
     {
