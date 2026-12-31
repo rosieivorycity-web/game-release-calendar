@@ -10,7 +10,7 @@
       "Switch",
       "Switch 2"
     ],
-    "event_count": 14240,
+    "event_count": 14241,
     "feed_filename": "game-releases.ics",
     "source_policy": "Prefer official publisher/platform/store announcements; use reputable release calendars for discovery and mark uncertain information clearly.",
     "igdb_sync": {
@@ -325753,6 +325753,31 @@
       ],
       "igdb_updated_at": "2025-10-24T07:40:41+00:00",
       "igdb_release_status": null
+    },
+    {
+      "uid": "80aa86170aef04f8c296b4@game-release-calendar",
+      "date": "2026-12-31",
+      "title": "The Golden Cage",
+      "platforms": [
+        "PC"
+      ],
+      "release_type": "Game",
+      "price": "TBA / not verified",
+      "notes": "Automatically added from IGDB. Release date is synchronized; price is not.",
+      "summary": "The Golden Cage is a pixel art life sim about one whole life in Port Halcyon, a small seaside town where about two hundred people have homes, jobs and routines of their own. You arrive by bus with one bag and no plan. Find work, make friends, fall in love, raise a family or get into trouble with the law. Talk to people by typing: they answer in their own words and remember what you said, using an AI that runs on…",
+      "cover_image_id": "coe45a",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_small_2x/coe45a.jpg",
+      "source": "https://www.igdb.com/games/the-golden-cage",
+      "source_kind": "igdb",
+      "status": "confirmed",
+      "last_verified": "2026-12-31",
+      "sequence": 0,
+      "igdb_game_id": 440096,
+      "igdb_release_date_ids": [
+        1022108
+      ],
+      "igdb_updated_at": "2026-12-31T22:16:35+00:00",
+      "igdb_release_status": "Full Release"
     },
     {
       "uid": "fb22c7d7694fd049ac869c@game-release-calendar",
